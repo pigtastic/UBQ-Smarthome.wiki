@@ -2,6 +2,8 @@
   * [Backend](./Backend)
   * [Einleitung](./Einleitung)
   * [Projektplanung](./Projektplanung)
+  * Systemarchitektur
+    * [Client](./Systemarchitektur%3A-Client)
   * [Technologie Stack](./Technologie-Stack)
     * [Angular](./Technologie-Stack%3A-Angular)
     * [Apollo Server (Express)](./Technologie-Stack%3A-Apollo-Server-(Express))
