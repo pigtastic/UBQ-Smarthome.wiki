@@ -1,9 +1,6 @@
   * [Home](./Home)
   * [Backend](./Backend)
   * [Einleitung](./Einleitung)
-  * Frontend
-    * [Angular](./Frontend%3A-Angular)
-    * [How to start](./Frontend%3A-How-to-start)
   * [Projektidee](./Projektidee)
   * [Technologie Stack](./Technologie-Stack)
     * [Angular](./Technologie-Stack%3A-Angular)
