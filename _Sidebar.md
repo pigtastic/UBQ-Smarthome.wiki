@@ -1,10 +1,11 @@
   * [Home](./Home)
   * [Backend](./Backend)
   * [Einleitung](./Einleitung)
-  * [Projektidee](./Projektidee)
+  * [Projektplanung](./Projektplanung)
   * [Technologie Stack](./Technologie-Stack)
     * [Angular](./Technologie-Stack%3A-Angular)
     * [Apollo Server (Express)](./Technologie-Stack%3A-Apollo-Server-(Express))
+    * [Entwicklungsumgebung](./Technologie-Stack%3A-Entwicklungsumgebung)
     * [GraphQL API & Modules](./Technologie-Stack%3A-GraphQL-API-&-Modules)
     * [MQTT](./Technologie-Stack%3A-MQTT)
 
