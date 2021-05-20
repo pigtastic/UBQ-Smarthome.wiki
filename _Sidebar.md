@@ -1,5 +1,4 @@
   * [Home](./Home)
-  * [Backend](./Backend)
   * [Einleitung](./Einleitung)
   * Projektabschluss
     * [Erreichtes Ziel](./Projektabschluss%3A-Erreichtes-Ziel)
