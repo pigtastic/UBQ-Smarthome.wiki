@@ -1,10 +1,8 @@
   * [Home](./Home)
-  * [Einleitung](./Einleitung)
   * [Installation](./Installation)
   * Projektabschluss
     * [Erreichtes Ziel](./Projektabschluss%3A-Erreichtes-Ziel)
     * [Zeitjournal](./Projektabschluss%3A-Zeitjournal)
-  * [Projektplanung](./Projektplanung)
   * Systemarchitektur
     * [Client](./Systemarchitektur%3A-Client)
     * [Datenmodell](./Systemarchitektur%3A-Datenmodell)
