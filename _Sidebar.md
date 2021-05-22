@@ -1,5 +1,6 @@
   * [Home](./Home)
   * [Einleitung](./Einleitung)
+  * [Installation](./Installation)
   * Projektabschluss
     * [Erreichtes Ziel](./Projektabschluss%3A-Erreichtes-Ziel)
     * [Zeitjournal](./Projektabschluss%3A-Zeitjournal)
@@ -8,7 +9,6 @@
     * [Client](./Systemarchitektur%3A-Client)
     * [Datenmodell](./Systemarchitektur%3A-Datenmodell)
     * [Embeded MQTT Server](./Systemarchitektur%3A-Embeded-MQTT-Server)
-    * [Installation des Servers](./Systemarchitektur%3A-Installation-des-Servers)
     * [Server](./Systemarchitektur%3A-Server)
   * [Technologie Stack](./Technologie-Stack)
     * [Angular](./Technologie-Stack%3A-Angular)
