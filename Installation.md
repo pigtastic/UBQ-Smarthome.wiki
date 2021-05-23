@@ -21,7 +21,7 @@ echo '\n FINISH'
 Die Images werden von Dockerhub gezogen, zudem wird ein Image von MongoDB passend für den Raspberry Pi gepullt. <br> Als nächstes wird mit ```docker compose up --detach``` der Verbund aus Anwendungen als Container gebaut und gestartet.
 
 
-Das docker-compose file sieht wie folgt aus:
+Die docker-compose.yaml Datei sieht wie folgt aus:
 ```yml
 
 version: '3'
