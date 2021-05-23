@@ -15,14 +15,14 @@ WORKDIR /usr/src/app
 
 # Kopieren der package*.json um notwendige Abhänigtkeiten  zu installieren
 COPY package*.json ./ 
-RUN npm ci #4
+RUN npm ci
 
-COPY . . #5
+COPY . .
 
-EXPOSE 4000 #6
+EXPOSE 4000
 
 # Befehl mit dem die Anwendung gestartet wird
-ENTRYPOINT [ "npm", "run", "prodServer" ] #7
+ENTRYPOINT [ "npm", "run", "prodServer" ]
 ```
 
 
