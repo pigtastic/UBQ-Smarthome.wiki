@@ -1,4 +1,4 @@
-Um das gesamte Projekt zu starten muss nur das [Starter-Projekt](https://github.com/pigtastic/gaia-starter) geklont werden und das entsprechende Skript ausgeführt werden. Das Skript für den Raspberry Pi sieht wie folgt aus:
+Um das gesamte Projekt zu starten muss das [Starter-Projekt](https://github.com/pigtastic/gaia-starter) geklont werden und das passende Skript ausgeführt werden. Aktuell unterstützen die Skripte die Installation auf Linux sowie im speziellen für den Raspberry Pi. Das Skript für den Raspberry Pi sieht wie folgt aus:
 ```bash
 
 #!/bin/sh
@@ -18,7 +18,7 @@ docker compose up --detach
 echo '\n FINISH'
 ```
 
-Die Images werden von Dockerhub gezogen, zudem wird ein Image von MongoDB passend für den Raspberry Pi gepullt. <br> Als nächstes wird mit ```docker compose up --detach``` der Verbund aus Anwendungen als Container gebaut und gestartet.
+Die Gaia-Images werden von Dockerhub geladen, zudem wird ein Image von MongoDB passend für den Raspberry Pi gepullt. <br> Als nächstes wird mit ```docker compose up --detach``` der Verbund aus Container gebaut und im Hintergrund gestartet.
 
 
 Die docker-compose.yaml Datei sieht wie folgt aus:
@@ -31,7 +31,7 @@ services:
     image: pigtastic/gaia-ui:latest
     restart: always
     ports:
-      - "4200:80"
+      - "80:80"
     networks:
       - gaia-network
 
@@ -55,4 +55,4 @@ networks:
   gaia-network:
 ```
 
-Das Compose File definiert wie die einzelnen Images miteinander "verschnürt" werden. Um gegenseitig auf die offenen Ports zugreifen zu können werden alle Services einem gemeinsamen Netzwerk zugewiesen. Die Tags ```ports``` verknüpfen die Ports der Container mit den Ports des lokalen Geräts.
+Das Compose File definiert wie die einzelnen Images miteinander "verschnürt" werden. Um gegenseitig auf die offenen Ports zugreifen zu können werden alle Services einem gemeinsamen Netzwerk zugewiesen. Die Tags ```ports``` verknüpfen die Ports der Container mit den Ports des lokalen Geräts, damit die Client Website aufgerufen werden kann. Der Server sowie die Datenbank müssen ihre Ports nicht veröffentlichen. Um besser am Produkt entwickeln zu können ist dies aber dennoch der Fall.
