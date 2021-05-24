@@ -1,7 +1,11 @@
 ### Projektidee
-Grobe Beschreibung
+Da es mittlerweile viele verschiedene Protokolle und dazugehörige Produkte auf dem Smarthome-Markt gibt wollten wir eine Anwendung programmieren, die sich leicht um neue Übertragungsprotokolle erweitern lässt und zu einer einheitliche Schnittstelle zusammenfasst. Zudem soll ein Userinterface geschaffen werden, über das die vorhanden Geräte anzeigt und gesteuert werden können. Es soll dem Anwender möglich sein mit minimalsten technischen Kenntnissen das Produkt einzurichten und smarte Geräte hinzufügen zu können.
+
 ### Ziel des Projekts
-Genauerer Funktionsumfang 
+- MQTT als Bekanntes Protokoll für unsere Plattform
+- Angular Client
+- GraphQl im Backend, da minimale Daten und maximal Flexibilität
+
 ### Grober Projektentwurf
 ### Zeitplan
 Milestones erwähnen 
