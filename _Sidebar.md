@@ -1,6 +1,10 @@
   * [Home](./Home)
   * [Deployment](./Deployment)
   * [Einleitung](./Einleitung)
+  * Hardware
+    * [ESP8266 mit DS18b20](./Hardware%3A-ESP8266-mit-DS18b20)
+    * [Raspberry Pi](./Hardware%3A-Raspberry-Pi)
+    * [Shelly 1](./Hardware%3A-Shelly-1)
   * [Installation](./Installation)
   * Projektabschluss
     * [Erreichtes Ziel](./Projektabschluss%3A-Erreichtes-Ziel)
