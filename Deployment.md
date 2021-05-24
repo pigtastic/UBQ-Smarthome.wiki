@@ -19,6 +19,7 @@ RUN npm ci
 
 COPY . .
 
+# Explizite Angabe des freigelegten Ports
 EXPOSE 4000
 
 # Befehl mit dem die Anwendung gestartet wird
@@ -30,6 +31,12 @@ ENTRYPOINT [ "npm", "run", "prodServer" ]
 
 ### Workflow
 Der Workflow deployt auf einen Pull Request auf main eine neue Version des Images zu Dockerhub.
+Folgender Ablauf beschreibt die Funktion des Workflows
+
+1. Das Repository wird auf dem Runner geclont
+2. Der Runner meldet sich mit den vorgegebenen Anmeldedaten bei Dockerhub an
+3. Die Github Action buildx baut die Anwendung für verschiedene Plattformen (linux/amd64, linux/armv7, linux/arm64)
+4. Unter dem angegebenen Tag wird das fertige Image veröffentlicht
 
 ```yml
 name: Docker_Image_Dockerhub_CD
