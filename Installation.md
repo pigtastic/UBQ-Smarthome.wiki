@@ -1,4 +1,5 @@
-Um das gesamte Projekt zu starten muss das [Starter-Projekt](https://github.com/pigtastic/gaia-starter) geklont werden und das passende Skript ausgeführt werden. Aktuell unterstützen die Skripte die Installation auf Linux sowie im speziellen für den Raspberry Pi. Das Skript für den Raspberry Pi sieht wie folgt aus:
+Um das gesamte Projekt zu starten muss in das [Starter-Verzeichniss](https://github.com/pigtastic/UBQ-Smarthome/tree/main/starter) gewechselt, der Ordner für das passende Betriebssystem ausgewählt, das passende Skript ausgeführt werden. Aktuell unterstützen die Skripte die Installation auf Linux sowie im speziellen für den Raspberry Pi.
+<br><br> Das Skript für den Raspberry Pi sieht wie folgt aus:
 ```bash
 
 #!/bin/sh
@@ -55,6 +56,6 @@ networks:
   gaia-network:
 ```
 
-Das Compose File definiert wie die einzelnen Images miteinander "verschnürt" werden. Um gegenseitig auf die offenen Ports zugreifen zu können werden alle Services einem gemeinsamen Netzwerk zugewiesen. Die Tags ```ports``` verknüpfen die Ports der Container mit den Ports des lokalen Geräts, damit die Client Website aufgerufen werden kann. Der Server sowie die Datenbank müssen ihre Ports nicht veröffentlichen. Um besser am Produkt entwickeln zu können ist dies aber dennoch der Fall. Die folgende Abbildung zeigt die Terminal-Ausgaben während der Installation.
+Das Compose File definiert wie die einzelnen Images miteinander "verschnürt" werden. Um gegenseitig auf die offenen Ports zugreifen zu können werden alle Services einem gemeinsamen Netzwerk zugewiesen. Die Tags ```ports``` verknüpfen die Ports der Container mit den Ports des lokalen Geräts, damit die Client Website aufgerufen werden kann. Der Server sowie die Datenbank müssen ihre Ports nicht veröffentlichen. Um besser am Produkt entwickeln zu können ist dies aber dennoch der Fall.<br> Die folgende Abbildung zeigt die Terminal-Ausgaben während der Installation.
 
 [[images/terminal_script.jpg]]
