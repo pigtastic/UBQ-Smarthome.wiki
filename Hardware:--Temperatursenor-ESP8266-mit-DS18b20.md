@@ -6,7 +6,9 @@ Nach kurzer Recherche ist die Entscheidung auf den [DS18b20-Sensor](https://data
 
 ## Verkabelung 
 
-Die Verkabelung ist denkbar einfach. Man benötigt Drei Jumper Kabel, einen 4,7k Ohm Widerstand, einen DS18b20 sowie den ESP8266. Ein Breadboard ist von Vorteil im Entwicklungsprozess. Um den gesamten Aufbau später dann in "Produktion" zu nutzen kann dieser auch auf eine Steckplatine aufgelötet werden.
+Die Verkabelung ist denkbar einfach. Man benötigt Drei Jumper Kabel, einen 4,7k Ohm Widerstand, einen DS18b20 sowie den ESP8266. Ein Breadboard ist von Vorteil im Entwicklungsprozess. Um den gesamten Aufbau später dann in "Produktion" zu nutzen kann dieser auch auf eine Steckplatine aufgelötet werden.<br><br>
+[[images/fritzing_temp.png]]
+
 
 ### Sketch für den ESP8266
 
