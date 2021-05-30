@@ -5,7 +5,7 @@ Der Nutzer benötigt lediglich eine Docker Installation.
 ## Wie wird aus der Anwendung ein Image?
 Die Grundlage zur Dockerisierung der Anwendung ist das sogenannte Dockerfile.
 Das Dockerfile definiert welche Software zusätzlich zur Anwendung installiert werden muss und gibt an mit welchem Befehl die Anwendung startet.
-Im Beispiel hier das Dockerfile des Servers.
+Im Beispiel genauer das Dockerfile des Servers erläutert:
 ```Dockerfile
 # Als Basis dient ein leichtgewichtiges Image mit vorinstallierten Node.js 12.x
 FROM node:12-alpine
@@ -26,12 +26,34 @@ EXPOSE 4000
 ENTRYPOINT [ "npm", "run", "prodServer" ]
 ```
 
+Das Dockerfile für gaia-ui enthält zudem den Befehl zu Installation eines [NGNIX](https://www.nginx.com).
+Dieser Webserver ist zuständig für die Auslieferung der Website.
+```Dockerfile
+FROM node:12.16.1-alpine As builder
+
+WORKDIR /usr/src/app
+
+COPY package.json package-lock.json ./
+
+RUN npm ci
+
+COPY . .
+
+// Befehl zum Build der Angular Application 
+RUN npm run build --prod
+
+Installation von nginx
+FROM nginx:1.15.8-alpine
+
+COPY --from=builder /usr/src/app/dist/gaia-app/ /usr/share/nginx/html
+```
 
 ## GitHub Actions 
 
 ### Workflow
 Der Workflow deployt auf einen Pull Request auf main eine neue Version des Images zu Dockerhub.
-Folgender Ablauf beschreibt die Funktion des Workflows
+Sowohl für gaia-server sowie gaia-ui wird dieser Workflow ausgeführt.
+Folgender Ablauf beschreibt die Funktion des Workflows:
 
 1. Das Repository wird auf dem Runner geclont
 2. Der Runner meldet sich mit den vorgegebenen Anmeldedaten bei Dockerhub an
