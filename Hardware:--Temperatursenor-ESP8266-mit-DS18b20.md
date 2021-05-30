@@ -24,14 +24,14 @@ Die Verkabelung ist denkbar einfach. Man benötigt Drei Jumper Kabel, einen 4,7k
 #define WIFI_PASSWORD ""
 
 // Raspberri Pi Gaia MQTT Broker
-#define MQTT_HOST IPAddress(192, 168, 2, 104)
+#define MQTT_HOST IPAddress(192, 168, 2, xxx)
 #define MQTT_PORT 1883
 
 //#define DEVICE_NAME
 
 // Temperature and Discovery MQTT Topics
-#define MQTT_Topiv_TEMP "gaia/ds18b20/temperature"
-#define MQTT_Topic_DISCOVERY "gaia/discovery/dsb18b20/config"
+#define MQTT_TOPIC_TEMP "gaia/ds18b20/temperature"
+#define MQTT_TOPIC_DISCOVERY "gaia/discovery/dsb18b20/config"
 
 // GPIO where the DS18B20 is connected to
 const int oneWireBus = 4;          
@@ -75,7 +75,7 @@ void connectToMqtt() {
 
 void onMqttConnect(bool sessionPresent) {
   Serial.println("Connected to MQTT.");
-  mqttClient.publish(MQTT_PUB_DISCOVERY, 1, true, "{topic: esp/ds18b20/temperature} ");
+  mqttClient.publish(MQTT_TOPIC_DISCOVERY, 1, true, "{topic: esp/ds18b20/temperature} ");
 }
 
 void onMqttDisconnect(AsyncMqttClientDisconnectReason reason) {
@@ -96,13 +96,7 @@ void setup() {
 
   mqttClient.onConnect(onMqttConnect);
   mqttClient.onDisconnect(onMqttDisconnect);
-  mqttClient.onSubscribe(onMqttSubscribe);
-  mqttClient.onUnsubscribe(onMqttUnsubscribe);
-  mqttClient.onPublish(onMqttPublish);
   mqttClient.setServer(MQTT_HOST, MQTT_PORT);
-  
-  // If your broker requires authentication (username and password), set them below
-  //mqttClient.setCredentials("REPlACE_WITH_YOUR_USER", "REPLACE_WITH_YOUR_PASSWORD");
   
   connectToWifi();
 }
@@ -116,9 +110,9 @@ void loop() {
     temp = sensors.getTempCByIndex(0);
 
     
-    // Publish an MQTT message on topic esp/ds18b20/temperature
-    uint16_t packetIdPub1 = mqttClient.publish(MQTT_PUB_TEMP, 1, true, String(temp).c_str());                            
-    Serial.printf("Publishing on topic %s, packetId: %i ", MQTT_PUB_TEMP, packetIdPub1);
+    // Publish an MQTT message on topic gaia/ds18b20/temperature
+    uint16_t packetIdPub1 = mqttClient.publish(MQTT_TOPIC_TEMP, 1, true, String(temp).c_str());                            
+    Serial.printf("Publishing on topic %s, packetId: %i ", MQTT_TOPIC_TEMP, packetIdPub1);
     Serial.printf("Message: %.2f \n", temp);
   }
 }
