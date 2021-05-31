@@ -1,7 +1,7 @@
   * [Home](./Home)
   * [Deployment](./Deployment)
   * [Einleitung](./Einleitung)
-  * Hardware
+  * [Hardware](./Hardware)
     * [Temperatursenor ESP8266 mit DS18b20](./Hardware%3A--Temperatursenor-ESP8266-mit-DS18b20)
     * [Raspberry Pi](./Hardware%3A-Raspberry-Pi)
     * [Shelly 1](./Hardware%3A-Shelly-1)
