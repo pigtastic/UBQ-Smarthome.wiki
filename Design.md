@@ -18,7 +18,7 @@ Bei einem Blick auf das Mockup werden die verschiedenen Elemente, auf die wir We
 ### Gruppen-Menü
 ### Dashboard (?)
 ### Untere Navigationsleiste
-> #### Hinzufügen-Button
+  * #### Hinzufügen-Button
 
 ## Settingspage
 
