@@ -1,1 +1,1 @@
-Welcome to the UBQ-Smarhome wiki!
+Welcome to the UBQ-Smarthome wiki!
