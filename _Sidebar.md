@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [Angular](./Angular)
   * [Deployment](./Deployment)
   * [Einleitung](./Einleitung)
   * [Hardware](./Hardware)
@@ -16,7 +17,6 @@
     * [Embeded MQTT Server](./Systemarchitektur%3A-Embeded-MQTT-Server)
     * [Server](./Systemarchitektur%3A-Server)
   * [Technologie Stack](./Technologie-Stack)
-    * [Angular](./Technologie-Stack%3A-Angular)
     * [Apollo Server (Express)](./Technologie-Stack%3A-Apollo-Server-(Express))
     * [Docker](./Technologie-Stack%3A-Docker)
     * [Entwicklungsumgebung](./Technologie-Stack%3A-Entwicklungsumgebung)
