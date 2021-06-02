@@ -10,17 +10,17 @@ Zur Einarbeitung und Auffrischung der Kenntnisse empfanden wir den [Online Kurs 
 ***
 
 
-Was Angular so besonders macht:  
+*Was Angular so besonders macht:*
 
-Was Angular nicht so gut macht: 
+*Was Angular nicht so gut macht:* 
 
-Funktionsweise von Angular: 
+*Funktionsweise von Angular:* 
 
-Die verschiedenen Module: 
+*Die verschiedenen Module:* 
 
-Wie unheimlich vielfältig Angular ist: 
+*Wie unheimlich vielfältig Angular ist:*
 
-Welche Module wir benutzt haben: 
+*Welche Module wir benutzt haben:*
 
-Die Vor- und Nachteile der Module: 
+*Die Vor- und Nachteile der Module:* 
 
