@@ -1,13 +1,30 @@
 Unter Projektplanung
 
 ***
+## Designfindung
+
 Uns war von Anfang an klar, dass wir unser Design schlicht und übersichtlich halten wollen.
 Nachdem wir eine Weile über das Design diskutiert hatten, konnten wir unsere Vorstellungen in einem ersten Mockup festhalten:
 
 [[images/mockup-lightpage.png]]
 
+Da wir unsere Plattform zunächst an der Steuerung von Lichtern getestet hatten, war unser Mockup sehr auf das Thema "Licht" ausgerichtet.
+
+## Elemente
+
+Bei einem Blick auf das Mockup werden die verschiedenen Elemente, auf die wir Wert gelegt haben, deutlich:
+
+### Obere Leiste
+### Gruppen-Menü
+### Dashboard (?)
+### Untere Navigationsleiste
+> #### Hinzufügen-Button
+
+## Settingspage
 
 [[images/mockup-settingspage.png]]
+
+## Umsetzung
 
 Um unsere Webapplikation unseren Wünschen gemäß zu gestalten, haben wir uns von verschiedenen Modulen Gebrauch gemacht.
 
