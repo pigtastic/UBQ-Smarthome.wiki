@@ -15,10 +15,15 @@ Da wir unsere Plattform zunächst an der Steuerung von Lichtern getestet hatten,
 Bei einem Blick auf das Mockup werden die verschiedenen Elemente, auf die wir Wert gelegt haben, deutlich:
 
 ### Obere Leiste
+ Die obere Leiste sollte folgende Dinge anzeigen: Uhrzeit, Datum...
 ### Gruppen-Menü
 ### Dashboard (?)
+#### Widgets: 
+Wir wollten verschiedene Widgets anbieten, welche man individuell auf dem Dashboard anzeigen lassen konnte. Dazu zählten: Wetterwidget, Lichtwidget, ...
 ### Untere Navigationsleiste
-  * #### Hinzufügen-Button
+Die untere Navigationsleiste bestand aus zwei wesentlichen Elementen:
+1. #### Hinzufügen-Button
+2. #### Steuerelemente
 
 ## Settingspage
 
