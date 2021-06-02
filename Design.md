@@ -2,7 +2,8 @@ Unter Projektplanung
 
 ***
 
-*Mockups*
+[[images/mockup-lightpage.png]]
+[[images/mockup-settingspage.png]]
 
 Um unsere Webapplikation unseren Wünschen gemäß zu gestalten, haben wir uns von verschiedenen Modulen gebrauch gemacht.
 
