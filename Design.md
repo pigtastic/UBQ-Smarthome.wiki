@@ -1,1 +1,16 @@
 Unter Projektplanung
+
+***
+
+*Mockups*
+
+Um unsere Webapplikation unseren Wünschen gemäß zu gestalten, haben wir uns von verschiedenen Modulen gebrauch gemacht.
+
+Wir haben viele Module verwendet, welche durch Angular Materials bereitgestellt wurden.
+Darunter unter anderem:
+- KÄRTCHEN
+- Buttons und Slider und dies das
+Die Arbeit mit Angular Materials empfanden wir als sehr angenehm und es wurden und auch viele verschiedene Design-Möglichkeiten eröffnet.
+
+SVG
+
