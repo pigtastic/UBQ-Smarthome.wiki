@@ -2,13 +2,13 @@
 * [Einleitung](./Einleitung)
     * [Entwicklungsumgebung](./Entwicklungsumgebung)
 * [Projektplanung](./Projektplanung)
-* [Hardware]
+* Hardware
     * [Raspberry Pi](./Raspberry-Pi)
     * [Shelly 1](./Shelly-1)
     * [Temperatursenor ESP8266 mit DS18b20](./Temperatursenor-ESP8266-mit-DS18b20)
 * [Deployment](./Deployment)
 * [Installation](./Installation)
-* [Technologie Stack](./Technologie-Stack)
+* Technologie Stack
     * [Angular](./Angular)
     * [Apollo Server (Express)](./Apollo-Server-(Express))
     * [Docker](./Docker)
@@ -16,12 +16,12 @@
     * [MQTT](./MQTT)
     * [MongoDB](./MongoDB)
     * [Tasmota](./Tasmota) 
-* [Systemarchitketur]
+* Systemarchitketur
   * [Client](./Client)
     * [Design](./Design)
   * [Server](./Server)
     * [Datenmodell](./Datenmodell)
     * [Embeded MQTT Server](./Embeded-MQTT-Server)
-* [Projektabschluss]
+* Projektabschluss
     * [Erreichtes Ziel](./Erreichtes-Ziel)
     * [Zeitjournal](./Zeitjournal)
