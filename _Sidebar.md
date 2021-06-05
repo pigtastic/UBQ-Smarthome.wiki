@@ -2,6 +2,7 @@
 * [Einleitung](./Einleitung)
     * [Entwicklungsumgebung](./Entwicklungsumgebung)
 * [Projektplanung](./Projektplanung)
+    * [Design](./Design)
 * Hardware
     * [Raspberry Pi](./Raspberry-Pi)
     * [Shelly 1](./Shelly-1)
@@ -18,7 +19,6 @@
     * [Tasmota](./Tasmota) 
 * Systemarchitketur
   * [Client](./Client)
-    * [Design](./Design)
   * [Server](./Server)
     * [Datenmodell](./Datenmodell)
     * [Embeded MQTT Server](./Embeded-MQTT-Server)
