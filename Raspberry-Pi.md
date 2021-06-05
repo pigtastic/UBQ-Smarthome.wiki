@@ -1,5 +1,3 @@
-# Raspberry Pi
-
 Als Hardware für den Smarthome-Server und Webserver ist die Wahl auf den Raspberry Pi gefallen.
 Der Raspberry Pi bietet mit Raspberry Pi OS ein vollwertiges Betriebssystem und besitzt ein integriertes Wifi-Modul.
 Die Installation von Docker ist möglich, wodurch wir plattformunabhängig Entwickeln können und im Anschluss die fertige Anwendung unkompliziert auf den Pi Portieren können.
