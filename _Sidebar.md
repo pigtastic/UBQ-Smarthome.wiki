@@ -21,7 +21,7 @@
   * [Client](./Client)
   * [Server](./Server)
     * [Datenmodell](./Datenmodell)
-    * [Embedded MQTT Server](./Embeded-MQTT-Server)
+    * [Embedded MQTT Server](./Embedded-MQTT-Server)
 * Projektabschluss
     * [Erreichtes Ziel](./Erreichtes-Ziel)
     * [Zeitjournal](./Zeitjournal)
