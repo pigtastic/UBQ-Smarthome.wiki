@@ -17,7 +17,7 @@
     * [MQTT](./MQTT)
     * [MongoDB](./MongoDB)
     * [Tasmota](./Tasmota) 
-* Systemarchitketur
+* Systemarchitektur
   * [Client](./Client)
   * [Server](./Server)
     * [Datenmodell](./Datenmodell)
