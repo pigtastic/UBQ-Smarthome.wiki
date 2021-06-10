@@ -2,8 +2,6 @@
 
 *Folgende hatten wir uns noch gewünscht:* Webservice (?), Alexa Integration, Benutzerübersicht
 
-*haben wir?*: Alerting
-
 
 ***
 
