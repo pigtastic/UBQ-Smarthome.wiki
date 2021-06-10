@@ -1,3 +1,5 @@
+**TODO Leia**
+
 Message Queuing Telemetry Transport (MQTT) ist ein offenes Netzwerkprotokoll für die Kommunikation zwischen Maschinen. 
 Wir nutzten es, um Daten in Form von Nachrichten zwischen unserem Hub und unseren smarten Endgeräten auszutauschen.
 
