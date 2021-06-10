@@ -7,5 +7,22 @@ Da es mittlerweile viele verschiedene Protokolle und dazugehörige Produkte auf 
 - GraphQl im Backend, da minimale Daten und maximal Flexibilität
 
 ### Grober Projektentwurf
+
+Die grundlegendsten Pfeiler unserer Systemarchitektur stellten hierbei Client, Datenmodell, Embedded Server und Backend Server dar.  
+
+Unsere Funktionalitäten wurden während des Projekts mithilfe von Shellys getestet
+
+**TODO** blablabl online machen wir dies und das mit dem dingens und dann schicken wir Daten oder so und ja. 
+
+**TODO** ESP8266 mit Custom Firmware (selbst geschrieben) und verbundenem Tempsensor
+
+// Außerdem Raspberry Pi mit einem angebauten Temperatursensor (?)  
+
+Die Daten speichern und verwalten wir mit einer MongoDB. 
+
+Unsere Plattform läuft über einen Apollo Server. Dieser ist für die Verarbeitung der Daten und der Anbindung zur Datenbank, sowie die Handhabung der Protokollhändler zuständig.
+
+Dank eines Docker Images kann das die gesamte Implementierung einfach auf lokalen Geräten installiert werden.
+Somit brauchen die Nutzer keine tiefgreifende Kenntnisse in der Verwaltung von Servern, um Gaia zu nutzen.
 ### Zeitplan
 **TODO** Milestones erwähnen (Sprints?) 
