@@ -17,7 +17,8 @@ Bei einem Blick auf das Mockup werden die verschiedenen Elemente, auf die wir We
 ### Obere Leiste
  Die obere Leiste sollte folgende Dinge anzeigen: Uhrzeit, Datum...
 ### Gruppen-Menü
-### Dashboard (?)
+### Content (?)
+**TODO Leia**
 #### Widgets: 
 Wir wollten verschiedene Widgets anbieten, welche man individuell auf dem Dashboard anzeigen lassen konnte. Dazu zählten: Wetterwidget, Lichtwidget, ...
 ### Untere Navigationsleiste
