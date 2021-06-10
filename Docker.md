@@ -1,3 +1,5 @@
+**TODO MaMa**
+
 Docker ist eine Plattform zur Prozess-Virtualisierung mithilfe von Containern. Sie erleichtert die Entwicklung sowie den Betrieb der gesamten Anwendung erheblich, weil hier Abhängigkeiten auf Bibliotheken und Versionen des Betriebssystems vermieden werden. 
 
 Wir haben Docker genutzt, um unseren Apollo Server lokal lauffähig zu machen.
