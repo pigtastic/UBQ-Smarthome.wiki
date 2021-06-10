@@ -8,4 +8,4 @@ Da es mittlerweile viele verschiedene Protokolle und dazugehörige Produkte auf 
 
 ### Grober Projektentwurf
 ### Zeitplan
-Milestones erwähnen 
+**TODO** Milestones erwähnen (Sprints?) 
