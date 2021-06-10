@@ -12,9 +12,9 @@ Die grundlegendsten Pfeiler unserer Systemarchitektur stellten hierbei Client, D
 
 Unsere Funktionalitäten wurden während des Projekts mithilfe von Shellys getestet
 
-**TODO** blablabl online machen wir dies und das mit dem dingens und dann schicken wir Daten oder so und ja. 
+**TODO Leia** blablabl online machen wir dies und das mit dem dingens und dann schicken wir Daten oder so und ja. 
 
-**TODO** ESP8266 mit Custom Firmware (selbst geschrieben) und verbundenem Tempsensor
+**TODO Leia** ESP8266 mit Custom Firmware (selbst geschrieben) und verbundenem Tempsensor
 
 // Außerdem Raspberry Pi mit einem angebauten Temperatursensor (?)  
 
@@ -25,4 +25,4 @@ Unsere Plattform läuft über einen Apollo Server. Dieser ist für die Verarbeit
 Dank eines Docker Images kann das die gesamte Implementierung einfach auf lokalen Geräten installiert werden.
 Somit brauchen die Nutzer keine tiefgreifende Kenntnisse in der Verwaltung von Servern, um Gaia zu nutzen.
 ### Zeitplan
-**TODO** Milestones erwähnen (Sprints?) 
+**TODO Leia** Milestones erwähnen (Sprints?) 
