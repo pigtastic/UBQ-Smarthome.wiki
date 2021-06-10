@@ -1,3 +1,5 @@
+**TODO Leia mehr über angular (vor-nachteile etc.)**
+
 Angular ist ein TypeScript-basiertes Framework zur Entwicklung von Front-End-Webapplikationen.
 
 Wir haben uns dazu entschieden mit Angular zu arbeiten, da einige Gruppenmitglieder bereits Erfahrungen mit Angular sammeln konnten und die Idee des MVVM (Model View ViewModel) Entwurfsmusters von Angular sehr gut fanden.
