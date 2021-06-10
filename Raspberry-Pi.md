@@ -3,3 +3,5 @@ Der Raspberry Pi bietet mit Raspberry Pi OS ein vollwertiges Betriebssystem und 
 Die Installation von Docker ist möglich, wodurch wir plattformunabhängig Entwickeln können und im Anschluss die fertige Anwendung unkompliziert auf den Pi Portieren können.
 Wir arbeiten mit der 3 Generation des Pi's, da wir die Spezifikationen als ausreichend bewerten und es kein Grund gibt ein leistungsstärkeres, aber teureres Model der 4. Generation zu nutzen. 
 
+**TODO MaMa ausführlicher**
+
