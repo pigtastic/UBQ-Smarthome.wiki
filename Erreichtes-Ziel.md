@@ -1,3 +1,5 @@
+**TODO Leia**
+
 *Folgende nice to haves gemacht:* App, Geräte in Gruppen einordnen
 
 *Folgende hatten wir uns noch gewünscht:* Webservice (?), Alexa Integration, Benutzerübersicht
