@@ -8,7 +8,7 @@ Das von uns gewählte Thema konzentrierte sich darauf, dass wir eine Smarthome-P
 
 Wir entschieden uns dazu, unser Projekt "Gaia" zu nennen, da Gaia die erste griechische Göttin war, die aus dem Chaos hervorgegangen ist. Durch dieses Bild einer allumfassenden Instanz wurde unser Ziel, diverse Smart Home Geräte auf einer einzigen Plattform gebündelt verwalten zu können, zum Ausdruck gebracht. 
 
-Die Grundlegendsten Pfeiler unserer Systemarchitektur stellten hierbei Client, Datenmodell, Embedded Server und Server dar.  
+Die grundlegendsten Pfeiler unserer Systemarchitektur stellten hierbei Client, Datenmodell, Embedded Server und Server dar.  
 
 Unsere Funktionalitäten wurden während des Projekts mithilfe von Shellys getestet blablabl online machen wir dies und das mit dem dingens und dann schicken wir Daten oder so und ja. 
 
