@@ -1,1 +1,1 @@
-gwtc -f pdf -o pdf  .
+gwtc -f pdf -o pdf --pdf-page-count -t Gaia-Smart-Home .
