@@ -1,3 +1,2 @@
 ---
-
-**TODO MaMa**
+Als Steuerelemente für das Licht haben wir uns für Shelly 1 entschieden. Das sind WLAN-fähige Unterputzmodule des bulgarischen Herstellers Allterco Robotics. Damit können bestehende Bauten relativ simpel smart gemacht werden.
