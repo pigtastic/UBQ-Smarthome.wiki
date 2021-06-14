@@ -26,6 +26,8 @@ Im Rahmen der Findungsphase hatten wir uns viele Gedanken gemacht, was unsere Pl
 
 [[images/dashboard.png]]
 
+Unser Dashboard ist eine wichtige Seite unserer Plattform, da dort ausgewählte Widgets, und somit wichtige Informationen und Steuerungsfunktionen, ihren Platz finden. Wir haben in unserer Demo bereits einige Widgets auf unserem Dashboard platziert, um die Funktionalitäten besser illustrieren zu können. 
+
 ### Individuell anpassbares Dashboard
 
 Unser Dashboard ist durch den Nutzer individuell anpassbar. Hier können je nach Belieben Widgets platziert werden. Wie viele Widgets von welcher Art angelegt werden sollen spielt keine Rolle. Der Kreativität sind keine Grenzen gesetzt. In unserem Beispiel (siehe Screenshot) haben wir von jedem unserer implementierten Widgets eins platziert. Von den Lichtwidgets haben wir sogar direkt drei Stück auf dem Dashboard platziert, um alle verfügbaren, steuerbaren Lichter bedienen zu können.
@@ -50,9 +52,13 @@ Mithilfe unseres Lichtwidgets kann man das angebundene Licht ein- und ausschalte
 
 [[images/categories.png]]
 
+Auf unserer Kategorien-Seite kann man die automatisch erkannten und eingepflegten Geräte nach Kategorien sortiert anzeigen lassen. So werden die Geräte in Lichter und Sensoren unterteilt und geordnet.
+
 ## Gruppen
 
 [[images/groups.png]]
+
+Auf unserer Gruppen-Seite kann man sich selbst Gruppierungen der Geräte anlegen. Um in den Editiermodus zu wechseln, muss man in der linken Menüspalte auf das Stiftsymbol klicken. Nun kann man bereits angelegte Gruppen bearbeiten oder löschen und sich aber auch eigene Gruppen neu anlegen. Mithilfe von Gruppen fällt es den Usern leichter, ihre Geräte wiederzufinden. Man kann beispielsweise seine Ausstattung nach Zimmern (Wohnzimmer, Schlafzimmer, Küche,...) oder aber auch nach Aktivitäten (Filmeabend, Hausparty, Entspannung,...) sortieren und eine Gruppe erstellen. Somit fällt die lästige Suche nach bestimmten Geräten weg, und man hat alles in der gewünschten Ordnung.
 
 ## Settingspage
 
