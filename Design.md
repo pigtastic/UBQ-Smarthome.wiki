@@ -24,9 +24,9 @@ Auf unserer großen Content-Page sollten die User genügend Platz haben, um die 
 Wir wollten verschiedene Widgets anbieten. Diese sollten individuell auf der Content-Page zusammengestellt werden können. In unseren ersten Überlegungen setzten wir vor allem auf Lichtwidgets den Fokus.
 ### Untere Navigationsleiste
 Die untere Navigationsleiste sollte aus zwei wesentlichen Elementen bestehen:
-1. #### Hinzufügen-Button
+1.  #### Hinzufügen-Button
 Bei unserer Designfindung wollten wir einen großen Button in der Mitte der Steuerelemente einbauen. Seine Funktion sollte darin bestehen, dass man Geräte einfach und schnell einfügen kann.
-2. #### Steuerelemente
+2.  #### Steuerelemente
 Über unsere Steuerelemente sollte man einfach zwischen den verschiedenen Gruppierungen der Endgeräte wechseln können. So kann sich der User beispielsweise alle Geräte in seiner Gruppe "Licht" anzeigen lassen.
 
 ## Settingspage
