@@ -15,13 +15,13 @@ Da wir unsere Plattform zunächst an der Steuerung von Lichtern getestet hatten,
 Bei einem Blick auf das Mockup werden die verschiedenen Elemente, auf die wir Wert gelegt haben, deutlich:
 
 ### Obere Leiste
- Die obere Leiste sollte folgende Dinge anzeigen: Uhrzeit, Datum...
+ Die obere Leiste sollte folgende alltägliche Informationen wie die Uhrzeit oder auch das Datum auf einen Blick liefern.
 ### Gruppen-Menü
 
 ### Content
 Auf unserer großen Content-Page sollten die User genügend Platz haben, um die gewünschten Inhalte anzeigen zu lassen. In unseren Überlegungen sollten dort die Widgets wie z.B. ein Widget um Lichter zu steuern, ihren Platz finden.
 #### Widgets: 
-Wir wollten verschiedene Widgets anbieten, welche man individuell anzeigen kann. Dazu zählten unter anderem: ein Wetterwidget, ein Lichtwidget, ...
+Wir wollten verschiedene Widgets anbieten. Diese sollten individuell auf der Content-Page zusammengestellt werden können. In unseren ersten Überlegungen setzten wir vor allem auf Lichtwidgets den Fokus.
 ### Untere Navigationsleiste
 Die untere Navigationsleiste sollte aus zwei wesentlichen Elementen bestehen:
 1. #### Hinzufügen-Button
