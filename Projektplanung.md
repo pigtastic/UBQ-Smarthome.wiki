@@ -8,9 +8,20 @@ Da es mittlerweile viele verschiedene Protokolle und dazugehörige Produkte auf 
 
 ### Grober Projektentwurf
 
-Die grundlegendsten Pfeiler unserer Systemarchitektur stellten hierbei Client, Datenmodell, Embedded Server und Backend Server dar.  
+Zu Beginn des Projekts haben wir uns darüber ausgetauscht, wer von uns in welchen Bereichen bereits Erfahrungen sammeln konnte. Da Marcel und Marvin bereits viele Erfahrungen in der Backend-Entwicklung hatten und es sie auch interessierte, arbeiteten sie viel daran. Leia arbeitete sich hingegen in Angular und seine Funktionsweisen ein und widmete sich eher dem Frontend. Für uns war es wichtig, dass sich jeder in seiner Rolle wohlfühlt und Spaß an dem Projekt und der gemeinsamen Realisierung haben wird. 
 
-Unsere Funktionalitäten wurden während des Projekts mithilfe von Shellys getestet
+Zum Austausch erstellten wir uns einen kostenlosen [Slack](https://slack.com/intl/de-de/)-Server. Dieser bot uns die Möglichkeit, viele verschiedene Kanäle zu erstellen und in jedem Kanal spezifische projektbezogene Inhalte auszutauschen. Somit fiel es uns auch im Nachhinein leicht, gewünschte Informationen schnell und einfach wiederzufinden. Ein weiterer Vorteil an Slack war es, dass wir auch problemlos Dateien (beispielsweise Bilder oder PDFs) schicken und speichern konnten. 
+Durch diese Funktionen und noch einige mehr war Slack für uns eine gute und unkomplizierte Plattform zum gemeinsamen Austausch.
+
+**TODO MaMa SOS HILFE BITTE KEINE AHNUNG** Unsere grundlegende Systemarchitektur bestand aus: Client, Datenmodell, Embedded Server und Backend Server auf.
+
+
+
+Während ein User eine unkomplizierte und übersichtliche Erfahrung mit unserer Webapplikation machen konnte,
+
+Während des Projekts arbeiteten wir viel mit Shellys, um unsere Funktionalitäten zu testen. Das hatte den Hintergrund, dass einige von uns bereits solche Geräte im privaten Rahmen besaßen und auch schon viel damit herumexperimentiert hatten. Somit nahmen sie eine wichtige Rolle in unserem Projekt und dessen Testzwecken ein.
+
+
 
 **TODO Leia** blablabl online machen wir dies und das mit dem dingens und dann schicken wir Daten oder so und ja. 
 
