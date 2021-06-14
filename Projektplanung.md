@@ -17,7 +17,6 @@ Zur Übersicht unserer bereits erledigten und bevorstehenden Aufgaben und des da
 
 
 Nachdem für uns klar war, wie wir uns austauschen möchten, machten wir uns an unseren groben Projektentwurf.
-Unsere
 
 **TODO MaMa SOS HILFE BITTE KEINE AHNUNG** Unsere grundlegende Systemarchitektur bestand aus: Client, Datenmodell, Embedded Server und Backend Server auf.
 
