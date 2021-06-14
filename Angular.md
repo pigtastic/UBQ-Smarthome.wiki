@@ -9,6 +9,7 @@ Außerdem spielte bei der Entscheidung eine Rolle, dass sowohl im Frontend als a
 Zur Einarbeitung und Auffrischung der Kenntnisse empfanden wir den [Online Kurs auf Pluralsight](https://app.pluralsight.com/player?course=angular-fundamentals&author=jim-cooper&name=angular-fundamentals-m0&clip=0) als sehr gute Basis, um dem Projekt gerecht zu werden.
 
 
+
 ***
 
 
