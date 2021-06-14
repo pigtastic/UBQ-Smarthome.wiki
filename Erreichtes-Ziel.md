@@ -24,7 +24,7 @@ Im Rahmen der Findungsphase hatten wir uns viele Gedanken gemacht, was unsere Pl
 
 ## Dashboard
 
-*Screenshot Dashboard*
+[[images/dashboard.png]]
 
 ### Individuell anpassbares Dashboard
 ### Widgets
@@ -34,15 +34,15 @@ Im Rahmen der Findungsphase hatten wir uns viele Gedanken gemacht, was unsere Pl
 
 ## Kategorien
 
-*Screenshot mit Gerät*
+[[images/categories.png]]
 
 ## Gruppen
 
-*Screenshot mit Gerät*
+[[images/groups.png]]
 
 ## Settingspage
 
-*Screenshot Settingspage*
+[[images/settings.png]]
 
 
 
