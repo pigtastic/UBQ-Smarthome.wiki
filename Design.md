@@ -23,9 +23,11 @@ Auf unserer großen Content-Page sollten die User genügend Platz haben, um die 
 #### Widgets: 
 Wir wollten verschiedene Widgets anbieten, welche man individuell anzeigen kann. Dazu zählten unter anderem: ein Wetterwidget, ein Lichtwidget, ...
 ### Untere Navigationsleiste
-Die untere Navigationsleiste bestand aus zwei wesentlichen Elementen:
+Die untere Navigationsleiste sollte aus zwei wesentlichen Elementen bestehen:
 1. #### Hinzufügen-Button
+Bei unserer Designfindung wollten wir einen großen Button in der Mitte der Steuerelemente einbauen. Seine Funktion sollte darin bestehen, dass man Geräte einfach und schnell einfügen kann.
 2. #### Steuerelemente
+Über unsere Steuerelemente sollte man einfach zwischen den verschiedenen Seiten der Applikation wechseln können.
 
 ## Settingspage
 
