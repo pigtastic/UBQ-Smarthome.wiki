@@ -12,7 +12,7 @@ Die Verkabelung ist denkbar einfach. Man benötigt Drei Jumper Kabel, einen 4,7k
 
 ### Sketch für den ESP8266
 
-```c
+```c++
 #include <OneWire.h>
 #include <DallasTemperature.h>
 #include <ESP8266WiFi.h>
@@ -24,10 +24,8 @@ Die Verkabelung ist denkbar einfach. Man benötigt Drei Jumper Kabel, einen 4,7k
 #define WIFI_PASSWORD ""
 
 // Raspberri Pi Gaia MQTT Broker
-#define MQTT_HOST IPAddress(192, 168, 2, xxx)
-#define MQTT_PORT 1883
-
-//#define DEVICE_NAME
+#define MQTT_HOST IPAddress(192, 168, 2, XXX)
+#define MQTT_PORT 1883 // DEFAULT MQTT Port
 
 // Temperature and Discovery MQTT Topics
 #define MQTT_TOPIC_TEMP "gaia/ds18b20/temperature"
@@ -75,7 +73,7 @@ void connectToMqtt() {
 
 void onMqttConnect(bool sessionPresent) {
   Serial.println("Connected to MQTT.");
-  mqttClient.publish(MQTT_TOPIC_DISCOVERY, 1, true, "{topic: esp/ds18b20/temperature} ");
+  mqttClient.publish(MQTT_TOPIC_DISCOVERY, 1, true, "{\"topic\":\"gaia/ds18b20/temperature\"}");
 }
 
 void onMqttDisconnect(AsyncMqttClientDisconnectReason reason) {
