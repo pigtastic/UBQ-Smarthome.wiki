@@ -1,4 +1,4 @@
 ---
 **TODO MaMa**
 
-[[images/server-uml.jpg]] 
+[[images/server-uml.png]] 
