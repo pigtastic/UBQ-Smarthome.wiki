@@ -21,9 +21,6 @@ Nachdem für uns klar war, wie wir uns austauschen möchten, machten wir uns an 
 **TODO MaMa SOS HILFE BITTE KEINE AHNUNG** Unsere grundlegende Systemarchitektur bestand aus: Client, Datenmodell, Embedded Server und Backend Server auf.
 
 
-
-Während ein User eine unkomplizierte und übersichtliche Erfahrung mit unserer Webapplikation machen konnte,
-
 Während des Projekts arbeiteten wir viel mit Shellys, um unsere Funktionalitäten zu testen. Das hatte den Hintergrund, dass einige von uns bereits solche Geräte im privaten Rahmen besaßen und auch schon viel damit herumexperimentiert hatten. Somit nahmen sie eine wichtige Rolle in unserem Projekt und dessen Testzwecken ein.
 
 
