@@ -13,6 +13,10 @@ Zu Beginn des Projekts haben wir uns darüber ausgetauscht, wer von uns in welch
 Zum Austausch erstellten wir uns einen kostenlosen [Slack](https://slack.com/intl/de-de/)-Server. Dieser bot uns die Möglichkeit, viele verschiedene Kanäle zu erstellen und in jedem Kanal spezifische projektbezogene Inhalte auszutauschen. Somit fiel es uns auch im Nachhinein leicht, gewünschte Informationen schnell und einfach wiederzufinden. Ein weiterer Vorteil an Slack war es, dass wir auch problemlos Dateien (beispielsweise Bilder oder PDFs) schicken und speichern konnten. 
 Durch diese Funktionen und noch einige mehr war Slack für uns eine gute und unkomplizierte Plattform zum gemeinsamen Austausch.
 
+Zur Übersicht unserer bereits erledigten und bevorstehenden Aufgaben und des darin enthaltenen Codes entschieden wir uns für eine Organisation über GitHub. Für uns war die Planung des Projekts über GitHub bequem und einfach. Durch unsere erstellten Milestones und Tickets konnte man den Stand des Projekts und die Aufgaben, die noch bevorstanden, schnell und ohne Weiteres ablesen. Auch der Austausch des Codes war sehr komfortabel, da er über GitHub und die angebotenen Funktionen stattfand.
+
+
+
 **TODO MaMa SOS HILFE BITTE KEINE AHNUNG** Unsere grundlegende Systemarchitektur bestand aus: Client, Datenmodell, Embedded Server und Backend Server auf.
 
 
