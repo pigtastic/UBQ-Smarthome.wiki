@@ -56,7 +56,7 @@ Wir haben viele Module verwendet, welche durch Angular Material bereitgestellt w
 
 Angular Material bot uns durch die Vielzahl an Modulen eine große Auswahl, um die Vorstellungen unseres Designs umzusetzen. Daher fanden wir es für unser Projekt sehr hilfreich und sehr angenehm damit zu arbeiten. Dies wurde auch durch die [Seite von Angular Material](https://material.angular.io/) unterstützt, da man mit den verschiedenen Designs rumprobieren kann und den Code anschließend bequem zur Verfügung gestellt bekommt.
 
-Flex-Layout
-SVG
-diese anderen Icons
+### Flex-Layout
+
+Das Angular FlexLayoutModule haben wir zur Anordnung unserer Elemente genutzt. Somit konnten wir nicht nur den Abstand zu den Rändern oder auch die Ausrichtung der Elemente festlegen, sondern auch entscheiden wie breit und hoch unser Element sein sollte und ob es sich an eine Veränderung der Fenstergröße anpasst.
 
