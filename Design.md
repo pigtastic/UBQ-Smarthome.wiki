@@ -12,7 +12,7 @@ Da wir unsere Plattform zunächst an der Steuerung von Lichtern getestet hatten,
 Bei einem Blick auf das Mockup werden die verschiedenen Elemente, auf die wir Wert gelegt haben, deutlich:
 
 ### Obere Leiste
- Die obere Leiste sollte folgende alltägliche Informationen wie die Uhrzeit oder auch das Datum auf einen Blick liefern.
+ Die obere Leiste sollte alltägliche Informationen wie die Uhrzeit oder auch das Datum auf einen Blick liefern.
 ### Gruppen-Menü
 
 ### Content
