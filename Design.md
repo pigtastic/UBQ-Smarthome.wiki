@@ -1,6 +1,3 @@
-Unter Projektplanung
-
-***
 ## Designfindung
 
 Uns war von Anfang an klar, dass wir unser Design schlicht und übersichtlich halten wollen.
@@ -46,15 +43,15 @@ Um unsere Webapplikation unseren Wünschen gemäß zu gestalten, haben wir uns v
 
 Wir haben viele Module verwendet, welche durch Angular Material bereitgestellt wurden:
 
-- MatButton: bietet die Möglichkeit, vielfältig anpassbare Buttons in die UI einzubringen.
-- MatDividerModule: stellt Teiler zur Verfügung, um die UI übersichtlicher zu gestalten.
-- MatIconModule: haben wir genutzt, um unsere Applikation mit simplen Symbolen zu verschönern.
-- MatSliderModule: stellt Drag-and-Drop-Slider zur Verfügung. Diese haben wir vor allem bei unserem Lichtwidget benutzt, um eine Möglichkeit, das Licht zu dimmen, anzubieten.
-- MatSlideToggleModule: stellt einen simplen Schalter bereit, welchen wir für das an-/ausschalten der Lichter eingebaut haben.
-- MatSidenavModule: wurde von uns genutzt, um unsere seitliche Navigationsleiste abzugrenzen und zu implementieren.
-- MatCardModule: bietet die Möglichkeit, kleine "Kärtchen" darzustellen. Diese können mit dem gewünschten Inhalt gefüllt und nach Belieben angezeigt werden. Sie sollten für die Realisierung der Widgets verwendet werden. 
-- MatInputModule: liefert Eingabe-Textfelder. Wurden von uns unter anderem für die Eingabemöglichkeit der Serveradresse genutzt.
-- MatSelectModule: bringt die Möglichkeit mit sich, ein Auswahlmenü einzubauen. War für uns für die Realisierung der Sprachauswahl in unserem Settingsmenu von Nutzen.
+- **MatButton**: bietet die Möglichkeit, vielfältig anpassbare Buttons in die UI einzubringen.
+- **MatDividerModule**: stellt Teiler zur Verfügung, um die UI übersichtlicher zu gestalten.
+- **MatIconModule**: haben wir genutzt, um unsere Applikation mit simplen Symbolen zu verschönern.
+- **MatSliderModule**: stellt Drag-and-Drop-Slider zur Verfügung. Diese haben wir vor allem bei unserem Lichtwidget benutzt, um eine Möglichkeit, das Licht zu dimmen, anzubieten.
+- **MatSlideToggleModule**: stellt einen simplen Schalter bereit, welchen wir für das an-/ausschalten der Lichter eingebaut haben.
+- **MatSidenavModule**: wurde von uns genutzt, um unsere seitliche Navigationsleiste abzugrenzen und zu implementieren.
+- **MatCardModule**: bietet die Möglichkeit, kleine "Kärtchen" darzustellen. Diese können mit dem gewünschten Inhalt gefüllt und nach Belieben angezeigt werden. Sie sollten für die Realisierung der Widgets verwendet werden. 
+- **MatInputModule**: liefert Eingabe-Textfelder. Wurden von uns unter anderem für die Eingabemöglichkeit der Serveradresse genutzt.
+- **MatSelectModule**: bringt die Möglichkeit mit sich, ein Auswahlmenü einzubauen. War für uns für die Realisierung der Sprachauswahl in unserem Settingsmenu von Nutzen.
 
 Die Arbeit mit Angular Materials empfanden wir als sehr angenehm und es wurden und auch viele verschiedene Design-Möglichkeiten eröffnet.
 
