@@ -27,6 +27,7 @@ Im Rahmen der Findungsphase hatten wir uns viele Gedanken gemacht, was unsere Pl
 [[images/dashboard.png]]
 
 ### Individuell anpassbares Dashboard
+Unser Dashboard ist durch den Nutzer individuell anpassbar. Hier können je nach Belieben Widgets platziert werden. Wie viele Widgets von welcher Art angelegt werden sollen spielt keine Rolle. Der Kreativität sind keine Grenzen gesetzt. In 
 ### Widgets
 #### Temperatur
 #### Wetter
