@@ -9,5 +9,8 @@ Die verschiedenen Seiten des Frontends werden über Angular Routen gesteuert. Ü
 
 Die Daten für die App werden entkoppelt von den Komponenten über Services bereitgestellt. Über Dependency Injection greifen die Komponenten auf die Services zu und starten das abholen der Daten vom Server. Die Services nutzen den Apollo Client um mit GraphQL Anfragen and die API zu schicken. Die Queries und Mutations dazu werden in GraphQL Dateien angelegt.
 
-Durch ein externes Tool werden automatisch Typen vom Server und die Queries und Mutations vom Client zu einer Datei generiert, von der aus eben diese importiert und genutzt werden können. Das sorgt für eine Typsicherheit am Client und eine einfach Nutzbarkeit.
+Durch ein externes Tool werden automatisch Typen vom Server und die Queries und Mutations vom Client zu einer Datei generiert, von der aus eben diese importiert und genutzt werden können. Das sorgt für eine Typsicherheit am Client und eine einfachere Nutzbarkeit.
 
+Die ganze Struktur ist Angular typisch als Baum aufgebaut. Das bedeutet es gibt einen Einstiegspunkt in die Applikation von der aus alle Komponenten voneinander Erben.
+
+/Users/marcel/Downloads/AppModule.png
