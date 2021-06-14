@@ -17,10 +17,11 @@ Bei einem Blick auf das Mockup werden die verschiedenen Elemente, auf die wir We
 ### Obere Leiste
  Die obere Leiste sollte folgende Dinge anzeigen: Uhrzeit, Datum...
 ### Gruppen-Menü
-### Content (?)
-**TODO Leia**
+
+### Content
+Auf unserer großen Content-Page sollten die User genügend Platz haben, um die gewünschten Inhalte anzeigen zu lassen. In unseren Überlegungen sollten dort die Widgets wie z.B. ein Widget um Lichter zu steuern, ihren Platz finden.
 #### Widgets: 
-Wir wollten verschiedene Widgets anbieten, welche man individuell auf dem Dashboard anzeigen lassen konnte. Dazu zählten: Wetterwidget, Lichtwidget, ...
+Wir wollten verschiedene Widgets anbieten, welche man individuell anzeigen kann. Dazu zählten unter anderem: ein Wetterwidget, ein Lichtwidget, ...
 ### Untere Navigationsleiste
 Die untere Navigationsleiste bestand aus zwei wesentlichen Elementen:
 1. #### Hinzufügen-Button
