@@ -48,13 +48,13 @@ Bei unserem Wetterwidget kann man sich das Wetter einer spezifischen Stadt anzei
 
 Mithilfe unseres Lichtwidgets kann man das angebundene Licht ein- und ausschalten. Es zeigt den Namen des hinterlegten Lichts und den Status, ob das Licht im Moment ein- oder ausgeschalten ist, an.
 
-## Kategorien
+## Kategorienpage
 
 [[images/categories.png]]
 
 Auf unserer Kategorien-Seite kann man die automatisch erkannten und eingepflegten Geräte nach Kategorien sortiert anzeigen lassen. So werden die Geräte in Lichter und Sensoren unterteilt und geordnet.
 
-## Gruppen
+## Gruppenpage
 
 [[images/groups.png]]
 
@@ -64,5 +64,17 @@ Auf unserer Gruppen-Seite kann man sich selbst Gruppierungen der Geräte anlegen
 
 [[images/settings.png]]
 
+Bei unserer Einstellungs-Seite kann man verschiedene Einstellungen an der Applikation vornehmen.
+
+### Serveradresse
+
+Das Feld der Serveradresse gibt an, auf welchem Server Gaia momentan läuft. Wenn es eine Erneuerung der Adresse geben sollte, kann man diese auch modifizieren.
+Um ein versehentliches Ändern der Serveradresse auszuschließen haben wir jedoch einen kleinen Sicherheitsmechanismus eingebaut. So muss der User bewusst auf den edit-Button klicken, um Änderungen an der Adresse vorzunehmen. Nachdem die Adresse abgeändert wurde, muss erneut auf den Button geklickt werden, um die Änderung zu bestätigen. 
+
+### Themes
+
+
+
+### Sprache
 
 
