@@ -39,8 +39,9 @@ Außerdem planten wir ebenfalls die Möglichkeit, die gewünschte Sprache einzus
 
 ## Umsetzung
 
-Um unsere Webapplikation unseren Wünschen gemäß zu gestalten, haben wir uns von verschiedenen Modulen Gebrauch gemacht.
+### Angular Material
 
+Um unsere Webapplikation unseren Wünschen gemäß zu gestalten, haben wir uns von Angular Material Gebrauch gemacht.
 Wir haben viele Module verwendet, welche durch Angular Material bereitgestellt wurden:
 
 - **MatButton**: bietet die Möglichkeit, vielfältig anpassbare Buttons in die UI einzubringen.
@@ -53,7 +54,7 @@ Wir haben viele Module verwendet, welche durch Angular Material bereitgestellt w
 - **MatInputModule**: liefert Eingabe-Textfelder. Wurden von uns unter anderem für die Eingabemöglichkeit der Serveradresse genutzt.
 - **MatSelectModule**: bringt die Möglichkeit mit sich, ein Auswahlmenü einzubauen. War für uns für die Realisierung der Sprachauswahl in unserem Settingsmenu von Nutzen.
 
-Angular Material bot uns durch die Vielzahl an Modulen eine große Auswahl, um die Vorstellungen unseres Designs umzusetzen. Daher fanden wir es für unser Projekt sehr hilfreich und sehr angenehm damit zu arbeiten. Dies wurde auch durch die Seite von Angular Material unterstützt, da man mit den verschiedenen Designs rumprobieren kann und den Code anschließend bequem zur Verfügung gestellt bekommt.
+Angular Material bot uns durch die Vielzahl an Modulen eine große Auswahl, um die Vorstellungen unseres Designs umzusetzen. Daher fanden wir es für unser Projekt sehr hilfreich und sehr angenehm damit zu arbeiten. Dies wurde auch durch die [Seite von Angular Material](https://material.angular.io/) unterstützt, da man mit den verschiedenen Designs rumprobieren kann und den Code anschließend bequem zur Verfügung gestellt bekommt.
 
 Flex-Layout
 SVG
