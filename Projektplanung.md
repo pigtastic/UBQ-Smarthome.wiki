@@ -31,7 +31,7 @@ Während des Projekts arbeiteten wir viel mit Shellys, um unsere Funktionalität
 
 // Außerdem Raspberry Pi mit einem angebauten Temperatursensor (?)  
 
-Die Daten speichern und verwalten wir mit einer MongoDB. 
+Die Daten speicherten und verwalteten wir mit einer MongoDB. 
 
 Unsere Plattform läuft über einen Apollo Server. Dieser ist für die Verarbeitung der Daten und der Anbindung zur Datenbank, sowie die Handhabung der Protokollhändler zuständig.
 
