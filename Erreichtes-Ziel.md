@@ -73,8 +73,10 @@ Um ein versehentliches Ändern der Serveradresse auszuschließen haben wir jedoc
 
 ### Themes
 
-
+In unserer Designfindungsphase hatten wir uns die Möglichkeit gewünscht, das Farbschema der Applikation nach eigenen Bedürfnissen anpassen zu können. Leider konnte diese Funktion von uns nicht mehr umgesetzt werden, da eine umfassende Einarbeitung in die Thematik erforderlich war und wir diesen Anforderungen zeitlich nicht mehr gerecht werden konnten.
 
 ### Sprache
+
+Um Gaia zu Internationalisieren haben wir ebenfalls die Funktion der Sprachauswahl eingebaut. So kann die präferierte Sprache ausgewählt werden, damit nahezu jeder Gaia nutzen kann.
 
 
