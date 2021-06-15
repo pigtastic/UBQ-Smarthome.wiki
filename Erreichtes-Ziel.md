@@ -18,7 +18,7 @@ Im Rahmen der Findungsphase hatten wir uns viele Gedanken gemacht, was unsere Pl
 Eine unserer grundlegenden Funktionalitäten, ohne welche unsere Projektidee nicht umsetzbar gewesen wäre, stellt die Webapplikation dar. Unsere Webapplikation bietet das Benutzerinterface. Da wir eine einfache und übersichtliche Plattform anbieten wollten ist sie also besonders wichtig. Daher haben wir uns viele Gedanken über das Design und die Steuerelemente gemacht, um unser Ziel einer anwenderfreundlichen Plattform zu erfüllen.
 Darüber hinaus haben wir eines unserer optionalen Features realisiert: eine dazugehörige App. Die App war für uns insofern wichtig, dass wir auch die Möglichkeit bieten wollten, Gaia von überall steuern zu können.
 
-### Geräte hinzufügen **MaMa drüberschauen**
+### Geräte hinzufügen
 
 Ebenfalls eine grundlegende Funktion stellt das Hinzufügen von Geräten dar. Denn was bringt uns eine Plattform um smarte Einrichtung zu steuern, wenn keine Geräte hinzugefügt werden können? Das Einpflegen von MQTT Geräten übernimmt Gaia beinahe vollautomatisch. Sobald die MQTT-Schnittstelle des Endgeräts aktiviert wurde, erkennt Gaia es und zeigt es an. Nun kann man ganz bequem das Gerät in die Liste einfügen und nach Belieben benennen.
 
