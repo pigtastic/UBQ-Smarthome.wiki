@@ -42,8 +42,7 @@ Wir haben uns dazu entschieden, während des Projekts mit Scrum zu arbeiten. Fü
 
 Unsere Meilensteine haben wir wie folgt festgelegt:
 
-* Meinelsteine Map erstellen und einfügen?*
-
+[[images/milestonesUI.png]]
 
 
 
