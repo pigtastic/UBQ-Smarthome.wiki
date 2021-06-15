@@ -1,12 +1,3 @@
-**TODO Leia**
-
-*Folgende nice to haves gemacht:* App, Geräte in Gruppen einordnen
-
-*Folgende hatten wir uns noch gewünscht:* Webservice (?), Alexa Integration, Benutzerübersicht
-
-
-***
-
 Im Rahmen der Findungsphase hatten wir uns viele Gedanken gemacht, was unsere Plattform können soll. Bei einem Blick auf unsere Projektplanung lässt sich sagen, dass wir unsere Idee wie gewünscht umsetzen konnten. Wir wollten Gaia entwickeln, da nicht alle smarten Endgeräte mit jeder Plattform kompatibel sind und uns das in der Vergangenheit bereits mehrmals vor Probleme gestellt hat. Darüber hinaus haben sich auch während der Entwicklung neue Ideen für Features ergeben, welche wir ebenfalls implementiert haben. Es gab jedoch leider auch Features die wir uns zwar im Vorneherein gewünscht haben, allerdings hat die Zeit nicht mehr gereicht oder es war doch mit aufwändigeren Workarounds verbunden, diese Features umzusetzen.
 
 # Unsere Funktionalitäten
@@ -89,3 +80,9 @@ Um Gaia zu Internationalisieren haben wir ebenfalls die Funktion der Sprachauswa
 
 
 # Was wir uns noch gewünscht hätten
+
+Leider konnten wir nicht alle gewünschten Funktionalitäten auch umsetzen. Daher beschreiben wir nun, was wir uns zwar noch gewünscht hätten, aber leider nicht (mehr) realisieren konnten.
+
+## Webservice
+## Alexa Integration
+## Benutzerübersicht
