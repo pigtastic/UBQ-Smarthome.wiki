@@ -18,7 +18,7 @@ Zur Übersicht unserer bereits erledigten und bevorstehenden Aufgaben und des da
 
 Nachdem für uns klar war, wie wir uns austauschen möchten, machten wir uns an unseren groben Projektentwurf.
 
-**TODO MaMa SOS HILFE BITTE KEINE AHNUNG** Unsere grundlegende Systemarchitektur bestand aus: Client, Datenmodell, Embedded Server und Backend Server auf.
+**TODO MaMa SOS HILFE BITTE KEINE AHNUNG -> Marvin kümmert sich** Unsere grundlegende Systemarchitektur bestand aus: Client, Datenmodell, Embedded Server und Backend Server auf.
 
 
 Während des Projekts arbeiteten wir viel mit Shellys, um unsere Funktionalitäten zu testen. Das hatte den Hintergrund, dass einige von uns bereits solche Geräte im privaten Rahmen besaßen und auch schon viel damit herumexperimentiert hatten. Somit nahmen sie eine wichtige Rolle in unserem Projekt und dessen Testzwecken ein.
@@ -29,7 +29,6 @@ Während des Projekts arbeiteten wir viel mit Shellys, um unsere Funktionalität
 
 **TODO Leia** ESP8266 mit Custom Firmware (selbst geschrieben) und verbundenem Tempsensor
 
-// Außerdem Raspberry Pi mit einem angebauten Temperatursensor (?)  
 
 Die Daten speicherten und verwalteten wir mit einer MongoDB. 
 
@@ -45,5 +44,6 @@ Unsere Meilensteine haben wir wie folgt festgelegt:
 [[images/milestonesUI.png]]
 
 
+**TODO Leia** Milestones erwähnen (Sprints?) : Die Milestones haben wir ja nicht jeden Mittwoch erreicht. Wir haben ja nur nach diesen unsere neuen Issues erstellt und wieder bis nächste Woch abgearbeitet. Wir können sagen, dass wir die Issues immer neu verteilt und ergänzt haben um nach und nach die jeweiligen Milestones zu erreichen, da die Milestones ja nicht unsere Sprintziele waren
 
-**TODO Leia** Milestones erwähnen (Sprints?) 
+[[images/milestonesServer.png]]
