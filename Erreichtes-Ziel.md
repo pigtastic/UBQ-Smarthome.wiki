@@ -88,3 +88,4 @@ In unserer Designfindungsphase hatten wir uns die Möglichkeit gewünscht, das F
 Um Gaia zu Internationalisieren haben wir ebenfalls die Funktion der Sprachauswahl eingebaut. So kann die präferierte Sprache ausgewählt werden, damit nahezu jeder Gaia nutzen kann.
 
 
+# Was wir uns noch gewünscht hätten
