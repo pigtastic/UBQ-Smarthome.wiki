@@ -14,13 +14,21 @@ Im Rahmen der Findungsphase hatten wir uns viele Gedanken gemacht, was unsere Pl
 ## Basis
 
 ### Webapplikation + App
-### Geräte hinzufügen
-### Licht ein/aus
 
-### Automatisches Einpflegen von MQTT Geräten (?)
-### Datenbank/Server Zeug auch erwähnen?
--> Systemarchitektur? oder Referenz?
+Eine unserer grundlegenden Funktionalitäten, ohne welche unsere Projektidee nicht umsetzbar gewesen wäre, stellt die Webapplikation dar. Unsere Webapplikation bietet das Benutzerinterface. Da wir eine einfache und übersichtliche Plattform anbieten wollten ist sie also besonders wichtig. Daher haben wir uns viele Gedanken über das Design und die Steuerelemente gemacht, um unser Ziel einer anwenderfreundlichen Plattform zu erfüllen.
+Darüber hinaus haben wir eines unserer optionalen Features realisiert: eine dazugehörige App. Die App war für uns insofern wichtig, dass wir auch die Möglichkeit bieten wollten, Gaia von überall steuern zu können.
 
+### Geräte hinzufügen **MaMa drüberschauen**
+
+Ebenfalls eine grundlegende Funktion stellt das Hinzufügen von Geräten dar. Denn was bringt uns eine Plattform um smarte Einrichtung zu steuern, wenn keine Geräte hinzugefügt werden können? Das Einpflegen von MQTT Geräten übernimmt Gaia beinahe vollautomatisch. Sobald die MQTT-Schnittstelle des Endgeräts aktiviert wurde, erkennt Gaia es und zeigt es an. Nun kann man ganz bequem das Gerät in die Liste einfügen und nach Belieben benennen.
+
+### Geräte ansteuern
+
+Die Ansteuerung der Geräte und die Änderung des Status sind ebenfalls elementare Funktionen. Somit können wir mit Gaia bereits Lichter ein- und ausschalten und auch Temperatursensoren auslesen.
+
+### Datenbank
+
+Um die Daten der Geräte (ID, angegebener Name, Status,...) zu speichern, haben wir uns eine Datenbank eingerichtet. Diese basiert auf MongoDB und ist ebenfalls ein wichtiger Bestandteil von Gaia. Alle Änderungen des Users werden festgehalten und in unserer Datenbank gespeichert. So muss bei der nächsten Nutzung nicht alles neu eingerichtet werden. Dank unserer Datenbank ist unser System persistent.
 
 ## Dashboard
 
