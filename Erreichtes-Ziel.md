@@ -85,4 +85,9 @@ Leider konnten wir nicht alle gewünschten Funktionalitäten auch umsetzen. Dahe
 
 ## Webservice
 ## Alexa Integration
+
+Die Alexa Integration war eines unserer Nice-to-have-Features, die es leider nicht mehr in die erste Version von Gaia geschafft haben. Wir hätten es schön gefunden, wenn man die Geräte auch über Sprachbefehle via Alexa hätte steuern können. Die Implementation dieser Funktion hätte allerdings deutlich mehr Zeit in Anspruch genommen. Da die Priorität dieser Funktion nicht so hoch war entschieden wir uns dazu, die Alexa Anbindung eventuell in einer späteren Version von Gaia zu implementieren.
+
 ## Benutzerübersicht
+
+Ein weiteres Feature, welches es leider nicht mehr geschafft hat war die Benutzerübersicht. Wir wollten die Möglichkeit anbieten, dass mehrere Benutzer auf Gaia agieren können. Dies wäre besonders sinnvoll für Familien, WGs oder andere Haushalte mit mehreren Bewohnern gewesen. Durch die Benutzerübersicht hätte jeder User seine eigenen Gruppen anlegen, und nach eigenen Wünschen gestalten, können. 
