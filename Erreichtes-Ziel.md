@@ -48,19 +48,19 @@ Bei unserem Wetterwidget kann man sich das Wetter einer spezifischen Stadt anzei
 
 Mithilfe unseres Lichtwidgets kann man das angebundene Licht ein- und ausschalten. Es zeigt den Namen des hinterlegten Lichts und den Status, ob das Licht im Moment ein- oder ausgeschalten ist, an.
 
-## Kategorienpage
+## Kategorien
 
 [[images/categories.png]]
 
 Auf unserer Kategorien-Seite kann man die automatisch erkannten und eingepflegten Geräte nach Kategorien sortiert anzeigen lassen. So werden die Geräte in Lichter und Sensoren unterteilt und geordnet.
 
-## Gruppenpage
+## Gruppen
 
 [[images/groups.png]]
 
 Auf unserer Gruppen-Seite kann man sich selbst Gruppierungen der Geräte anlegen. Um in den Editiermodus zu wechseln, muss man in der linken Menüspalte auf das Stiftsymbol klicken. Nun kann man bereits angelegte Gruppen bearbeiten oder löschen und sich aber auch eigene Gruppen neu anlegen. Mithilfe von Gruppen fällt es den Usern leichter, ihre Geräte wiederzufinden. Man kann beispielsweise seine Ausstattung nach Zimmern (Wohnzimmer, Schlafzimmer, Küche,...) oder aber auch nach Aktivitäten (Filmeabend, Hausparty, Entspannung,...) sortieren und eine Gruppe erstellen. Somit fällt die lästige Suche nach bestimmten Geräten weg, und man hat alles in der gewünschten Ordnung.
 
-## Settingspage
+## Einstellungen
 
 [[images/settings.png]]
 
