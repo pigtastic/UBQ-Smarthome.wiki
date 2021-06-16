@@ -93,5 +93,5 @@ Ein weiteres Feature, welches es leider nicht mehr geschafft hat war die Benutze
 
 ## Webservice
 
-Eine weitere Funktion welche wir uns für Gaia gewünscht hätten, und uns auch in Zukunft noch vorstellen können zu implementieren, ist ein angebotener Webservice. Momentan ist es leider nur möglich, Gaia im lokalen Netzwerk zu nutzen. Daher hätten wir es gerne möglich gemacht, Gaia von überall unterwegs steuern zu können.
+Eine weitere Funktion welche wir uns für Gaia gewünscht hätten, und uns auch in Zukunft noch vorstellen können zu implementieren, ist ein angebotener Webservice. Momentan ist es leider nur möglich, Gaia im lokalen Netzwerk zu nutzen. Daher hätten wir es gerne angeboten, Gaia von überall unterwegs steuern zu können.
 
