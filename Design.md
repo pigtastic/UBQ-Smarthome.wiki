@@ -14,6 +14,7 @@ Bei einem Blick auf das Mockup werden die verschiedenen Elemente, auf die wir We
 ### Obere Leiste
  Die obere Leiste sollte alltägliche Informationen wie die Uhrzeit oder auch das Datum auf einen Blick liefern.
 ### Gruppen-Menü
+Mit dem Gruppen-Menü (linkes Seitenmenü) wollten wir die Möglichkeit anbieten, selbst erstellte Gruppen von Geräten auf einen Blick zu sehen. Uns war es wichtig, dass die User die Möglichkeit haben, Gaia nach ihren persönlichen Bedürfnissen zu gestalten und zu ordnen.
 
 ### Content
 Auf unserer großen Content-Page sollten die User genügend Platz haben, um die gewünschten Inhalte anzeigen zu lassen. In unseren Überlegungen sollten dort die Widgets wie z.B. ein Widget um Lichter zu steuern, ihren Platz finden.
