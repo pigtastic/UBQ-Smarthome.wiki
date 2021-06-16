@@ -20,7 +20,7 @@
 * Systemarchitektur
   * [Client](./Client)
   * [Server](./Server)
-    * [Datenmodell](./Datenmodell)
+  * [Datenmodell](./Datenmodell)
 * Projektabschluss
     * [Erreichtes Ziel](./Erreichtes-Ziel)
     * [Zeitjournal](./Zeitjournal)
