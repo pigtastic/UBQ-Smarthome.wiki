@@ -1,4 +1,3 @@
-...
 Unser Datenmodel besteht aus 2 Kollektionen. 
 Zum einem gibt es eine List mit den Gruppen.
 Hier wird lediglich der Name mit einer Id eingespeichert.
