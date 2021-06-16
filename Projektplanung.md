@@ -23,21 +23,17 @@ Nachdem für uns klar war, wie wir uns austauschen möchten, machten wir uns an 
 
 Während des Projekts arbeiteten wir viel mit Shellys, um unsere Funktionalitäten zu testen. Das hatte den Hintergrund, dass einige von uns bereits solche Geräte im privaten Rahmen besaßen und auch schon viel damit herumexperimentiert hatten. Somit nahmen sie eine wichtige Rolle in unserem Projekt und dessen Testzwecken ein.
 
+Weitere Tests fanden mit einem ESP8266 statt. Diesen verbanden wir mit einem Temperatursensor und entwickelten eine passende Custom Firmware. Genutzt wurde er, um Temperaturen in einem Wohnzimmer zu messen. Diesen wollten wir ebenfalls mit Gaia vernetzen, um die Kompatibilität verschiedener Endgeräte zu erproben.
+
 Um die Daten unserer Plattform zu speichern, entschieden wir uns für eine MongoDB. Dahinter steckte die Überlegung, dass unsere Architekturen bereits sehr JSON-orientiert aufgebaut waren und MongoDB uns daher eine effiziente Integration bot. **???**
 Um die bereits bestehenden Daten und Daten, welche während der Laufzeit anfielen, zu synchronisieren, empfanden wir GraphQL als optimale Lösung.
-GraphQL stellte uns die Möglichkeit bereit, nur die benötigten Datensätze abzurufen und zu modifizieren, was sich positiv auf unser
-
-**TODO Leia** blablabl online machen wir dies und das mit dem dingens und dann schicken wir Daten oder so und ja. 
-
-**TODO Leia** ESP8266 mit Custom Firmware (selbst geschrieben) und verbundenem Tempsensor
-
-
-Die Daten speicherten und verwalteten wir mit einer MongoDB. 
+GraphQL stellte uns die Möglichkeit bereit, nur die benötigten Datensätze abzurufen und zu modifizieren, was sich positiv auf unsere Performance auswirkte.
 
 Unsere Plattform läuft über einen Apollo Server. Dieser ist für die Verarbeitung der Daten und der Anbindung zur Datenbank, sowie die Handhabung der Protokollhändler zuständig.
 
 Dank eines Docker Images kann das die gesamte Implementierung einfach auf lokalen Geräten installiert werden.
 Somit brauchen die Nutzer keine tiefgreifende Kenntnisse in der Verwaltung von Servern, um Gaia zu nutzen.
+
 ### Zeitplan
 Wir haben uns dazu entschieden, während des Projekts mit Scrum zu arbeiten. Für uns schien eine agile Entwicklungsmethode sinnvoller zu sein, da wir uns auf unsere Ideen während des Entwicklungsprozesses einlassen wollten. Es war auf jeden Fall sehr bereichernd flexibel an Gaia zu arbeiten, da uns einige unserer Features während des Entwicklungsprozesses eingefallen sind und wir diese nach unseren Bedürfnissen implementieren konnten. Auf der anderen Seite gab es auch wenige Features bei welchen wir uns vom Aufwand her verschätzt hatten und welche leider nicht so einfach zu realisieren waren wie gedacht. Auch da hat uns Scrum weitergeholfen, da wir diese Features einfach weglassen oder ersetzen konnten. Unsere Sprints fanden in einwöchigen Abständen statt. Wir haben uns immer mittwochs nach der Vorlesung getroffen und gemeinsam an dem Projekt gearbeitet und uns ausgetauscht. So konnten Fragen zur Umsetzung im Kollektiv geklärt und Probleme gemeinsam gelöst werden. Dennoch haben wir uns am Anfang des Projektes grobe Meilensteine zurechtgelegt, an welchen wir uns orientieren können. Das hat uns vor allem dabei geholfen, eine Orientierung zu haben, welche Punkte und noch wichtig sind und was uns noch alles bevorsteht.
 
