@@ -1,3 +1,5 @@
+![](images/docker.png)
+
 Docker ist eine Plattform zur Prozess-Virtualisierung mithilfe von Containern. Sie erleichtert die Entwicklung, das Testen sowie den Betrieb der gesamten Anwendung erheblich, weil hier Abhängigkeiten auf Bibliotheken und Versionen des Betriebssystems vermieden werden. 
 Sämtliche Bibliotheken/Abhängigkeiten, die von der Anwendung zum Betrieb benötigt werden, sind in einem sogenannten Image gebündelt.
 
