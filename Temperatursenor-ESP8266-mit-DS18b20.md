@@ -11,6 +11,7 @@ Die Verkabelung ist denkbar einfach. Man benötigt Drei Jumper Kabel, einen 4,7k
 ![](images/fritzing_temp.png)
 
 ### Sketch für den ESP8266
+Der Sketch kann über die Arduino IDE auf den Mikrocontroller aufgespielt werden. Fehlende Bibliotheken können über den Library-Manager der IDE installiert werden.
 
 ```c++
 #include <OneWire.h>
