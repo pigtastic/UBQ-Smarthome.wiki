@@ -1,3 +1,5 @@
+![](images/graphql.png)
+
 **TODO Leia**
 
 GraphQL ist eine relativ neue Abfragesprache aus dem Hause Facebook. Mit ihr können Daten in API ausgelesen und manipuliert werden. Seit GraphQL 2015 OpenSource wurde, wird sie immer beliebter.
