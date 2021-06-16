@@ -1,4 +1,4 @@
-![](images/tasmota.png)
+![](images/tasmota_logo.png)
 
 Als Firmware für die Shellies haben wir uns für Tasmota entschieden. Eine Open-Source Firmware, welche ursprünglich nur für Sonoff Geräte entwickelt, wurde. In der Weiterentwicklung wurde die Firmware für Geräte die auf ESP8266 Mikrokontroller basieren erweitert.
 
