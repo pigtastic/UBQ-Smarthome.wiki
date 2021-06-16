@@ -10,3 +10,5 @@ Wir arbeiten mit der 3. Generation des Pi's, da wir die Spezifikationen als ausr
 durch das Deployment mit Docker kann die Hardware ohne größeren Aufwand getauscht werden.
 
 Als günstiger und kompakter Einplatinenrechner ist der Raspberry Pi also bestens für das Projekt geeignet. Er kann um viele Module erweitert werden. In einem kleinen Gehäuse untergebracht lässt er sich dezent in den Wohnraum integrieren.
+
+![](images/gaia_case.png)
