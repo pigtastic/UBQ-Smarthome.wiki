@@ -11,7 +11,7 @@ Zur Einarbeitung und Auffrischung der Kenntnisse empfanden wir den [Online Kurs 
 
 
 ***
-
+CONTROLLTER VIEW PARALLEL
 
 *Was Angular so besonders macht:*
 
