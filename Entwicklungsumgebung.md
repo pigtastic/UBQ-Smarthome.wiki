@@ -8,7 +8,7 @@ Es werden nahezu alle gängigen Programmiersprachen unterstützt. Für Syntaxhig
 
 Um besonders sauberen Code zu schreiben wurde auch CodeMetrics benutzt. Dieses Plugin überprüft die zyklomatische Komplexität von Methoden. Um falsch geschriebene Wörter zu identifizieren wurde CodeSpellChecker benutzt. 
 
-Um den Code Style gleich zu halten wurde für das gesamte Projekt ESLint eingeführt. Das sorgt für Code Style Guidelines dafür, dass der Code über das gesamte Projekt konsistent bleibt. Dadurch werden auch viele Merge Konflikte vermieden. ESLint steht für die IDE auch als Plugin zur Verfügung, so das Missachtungen der Guidelines direkt gehilighted werden können.
+Um den Code Style gleich zu halten wurde für das gesamte Projekt ESLint eingeführt. Das sorgt für Code Style Guidelines dafür, dass der Code über das gesamte Projekt konsistent bleibt. Dadurch werden auch viele Merge Konflikte vermieden. ESLint steht für die IDE auch als Plugin zur Verfügung, sodass Missachtungen der Guidelines direkt gehilighted werden können.
 
 
 ### IntelliJ IDEA
