@@ -19,6 +19,7 @@ Zur Übersicht unserer bereits erledigten und bevorstehenden Aufgaben und des da
 Nachdem für uns klar war, wie wir uns austauschen möchten, machten wir uns an unseren groben Projektentwurf.
 Unser erste grobe Systemarchitektur bestand aus: Client, Embedded MQTT Server und Backend Server.
 
+### Umsetzungsübersicht
 
 Während des Projekts arbeiteten wir viel mit Shellys, um unsere Funktionalitäten zu testen. Das hatte den Hintergrund, dass einige von uns bereits solche Geräte im privaten Rahmen besaßen und auch schon viel damit herumexperimentiert hatten. Somit nahmen sie eine wichtige Rolle in unserem Projekt und dessen Testzwecken ein.
 
