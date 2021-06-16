@@ -6,7 +6,7 @@ Im Rahmen der Findungsphase hatten wir uns viele Gedanken gemacht, was unsere Pl
 
 ### Server
 
-Beim Server war besonders die Skalierbarkeit wichtig. Da der Server einfach für weitere Protokolle und Geräte erweiterbar sein sollte war hier viel Arbeit nötig. Mit der Zuständigkeitsverkettung der aufkommenden Anfragen zu den jeweiligen Handlern kann der Server mit dem Hinzufügen von Handlern einfach um andere Protokolle erweitert werden.
+Beim Server war besonders die Skalierbarkeit wichtig. Da der Server einfach für weitere Protokolle und Geräte erweiterbar sein sollte war hier viel Arbeit nötig. Mit der Zuständigkeitsverkettung der aufkommenden Anfragen zu den jeweiligen Handlern kann der Server mit dem Hinzufügen von Handlern einfach um andere Protokolle und Firmwares erweitert werden.
 
 Durch die Umsetzung der API mit GraphQL können auch hier einfach neue Typen wie Rolladen, Fensterkontakte oder Heizungssteuerungen integriert werden. Die Anfragen können für diese Typen leicht erweitert werden. Insgesamt erhält der Server dadurch eine gute Wartbarkeit.  
 
