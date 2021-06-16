@@ -31,7 +31,7 @@ Bei unserer Designfindung wollten wir einen großen Button in der Mitte der Steu
 
 ![](images/mockup-settingspage.png)
 
-Bei der Settingspage war es uns wichtig, dass der Nutzer die wichtigsten Einstellungen auf einen Blick hat. Bei der Eingabe der Server-Adresse war es uns zudem wichtig, dass der User keine versehentlichen Änderungen vornehmen kann. Daher haben wir einen zusätzlichen Editier-Button eingebaut. Änderungen an dem Textfeld können also nur vorgenommen werden, wenn der Editier-Button geklickt wurde.
+Bei der Settingspage war es uns wichtig, dass der Nutzer die wichtigsten Einstellungen auf einen Blick hat. Bei der Eingabe der Server-Adresse war es uns zudem wichtig, dass der User keine versehentlichen Änderungen vornehmen kann. Daher haben wir einen zusätzlichen Editier-Button eingeplant. Änderungen an dem Textfeld können also nur vorgenommen werden, wenn der Editier-Button geklickt wurde.
 
 Des Weiteren fanden wir die Idee, verschiedene Themes anzubieten schön. Somit sollte die Möglichkeit gegeben sein, die Gaia-App individuell einzurichten.
 
