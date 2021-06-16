@@ -12,6 +12,6 @@ Die Daten für die App werden entkoppelt von den Komponenten über Services bere
 Durch ein externes Tool werden automatisch Typen vom Server und die Queries und Mutations vom Client zu einer Datei generiert, von der aus eben diese importiert und genutzt werden können. Das sorgt für eine Typsicherheit am Client und eine einfachere Nutzbarkeit.
 
 Die ganze Struktur ist Angular typisch als Baum aufgebaut. Das bedeutet es gibt einen Einstiegspunkt in die Applikation von der aus alle Komponenten voneinander Erben.
-
+<div style="text-align:center">
 <img src="./images/app_module.png" width="500">
-
+</div>
