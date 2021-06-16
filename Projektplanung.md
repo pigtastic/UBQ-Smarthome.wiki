@@ -41,9 +41,9 @@ Wir haben uns dazu entschieden, während des Projekts mit Scrum zu arbeiten. Fü
 
 Unsere Meilensteine haben wir wie folgt festgelegt:
 
-[[images/milestonesUI.png]]
+![](images/milestonesUI.png)
 
 
 **TODO Leia** Milestones erwähnen (Sprints?) : Die Milestones haben wir ja nicht jeden Mittwoch erreicht. Wir haben ja nur nach diesen unsere neuen Issues erstellt und wieder bis nächste Woch abgearbeitet. Wir können sagen, dass wir die Issues immer neu verteilt und ergänzt haben um nach und nach die jeweiligen Milestones zu erreichen, da die Milestones ja nicht unsere Sprintziele waren
 
-[[images/milestonesServer.png]]
+![](images/milestonesServer.png)
