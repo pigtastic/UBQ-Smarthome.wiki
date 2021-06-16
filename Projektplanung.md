@@ -17,8 +17,7 @@ Zur Übersicht unserer bereits erledigten und bevorstehenden Aufgaben und des da
 
 
 Nachdem für uns klar war, wie wir uns austauschen möchten, machten wir uns an unseren groben Projektentwurf.
-
-**TODO MaMa SOS HILFE BITTE KEINE AHNUNG -> Marvin kümmert sich** Unsere grundlegende Systemarchitektur bestand aus: Client, Datenmodell, Embedded Server und Backend Server auf.
+Unser erste grobe Systemarchitektur bestand aus: Client, Embedded MQTT Server und Backend Server.
 
 
 Während des Projekts arbeiteten wir viel mit Shellys, um unsere Funktionalitäten zu testen. Das hatte den Hintergrund, dass einige von uns bereits solche Geräte im privaten Rahmen besaßen und auch schon viel damit herumexperimentiert hatten. Somit nahmen sie eine wichtige Rolle in unserem Projekt und dessen Testzwecken ein.
