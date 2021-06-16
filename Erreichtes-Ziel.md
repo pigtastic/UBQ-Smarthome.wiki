@@ -4,6 +4,12 @@ Im Rahmen der Findungsphase hatten wir uns viele Gedanken gemacht, was unsere Pl
 
 ## Basis
 
+### Server
+
+Beim Server war besonders die Skalierbarkeit wichtig. Da der Server einfach für weitere Protokolle und Geräte erweiterbar sein sollte war hier viel Arbeit nötig. Mit der Zuständigkeitsverkettung der aufkommenden Anfragen zu den jeweiligen Handlern kann der Server mit dem Hinzufügen von Handlern einfach um andere Protokolle erweitert werden.
+
+Durch die Umsetzung der API mit GraphQL können auch hier einfach neue Typen wie Rolladen, Fensterkontakte oder Heizungssteuerungen integriert werden. Die Anfragen können für diese Typen leicht erweitert werden. Insgesamt erhält der Server dadurch eine gute Wartbarkeit.  
+
 ### Webapplikation + App
 
 Eine unserer grundlegenden Funktionalitäten, ohne welche unsere Projektidee nicht umsetzbar gewesen wäre, stellt die Webapplikation dar. Unsere Webapplikation bietet das Benutzerinterface. Da wir eine einfache und übersichtliche Plattform anbieten wollten ist sie also besonders wichtig. Daher haben wir uns viele Gedanken über das Design und die Steuerelemente gemacht, um unser Ziel einer anwenderfreundlichen Plattform zu erfüllen.
