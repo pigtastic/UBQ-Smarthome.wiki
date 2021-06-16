@@ -1,5 +1,5 @@
 ---
-Als Steuerelemente für das Licht haben wir uns für Shelly 1 entschieden. Das sind WLAN-fähige Unterputzmodule des bulgarischen Herstellers Allterco Robotics. Damit können bestehende Bauten durch nachrüsten oder auch Neubauten einfach um eine intelligente Steuerung erweitert werden.
+Als Steuerelemente für das Licht haben wir uns für Shelly 1 entschieden. Das sind WLAN-fähige Unterputzmodule des bulgarischen Herstellers Allterco Robotics. Damit können bestehende Bauten durch Nachrüsten oder auch Neubauten einfach um eine intelligente Steuerung erweitert werden.
 
 Ein wesentlicher Vorteil der Shellies ist dabei, das Lampen weiter regulär mit dem Lichtschalter ausgeschalten, über die Schnittstelle des Shellys aber wieder eingeschaltet werden können. Bei anderen smarten Lösungen wie einer Phillips Hue Glühbirne oder ähnliches, ist die simultane Steuerung nicht möglich. 
 
