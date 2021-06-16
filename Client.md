@@ -13,4 +13,4 @@ Durch ein externes Tool werden automatisch Typen vom Server und die Queries und 
 
 Die ganze Struktur ist Angular typisch als Baum aufgebaut. Das bedeutet es gibt einen Einstiegspunkt in die Applikation von der aus alle Komponenten voneinander Erben.
 
-<img  align="center" src="./images/app_module.png" width="500">
+<img src="./images/app_module.png" width="600">
