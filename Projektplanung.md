@@ -41,6 +41,8 @@ Wir haben sie wie folgt festgelegt:
 
 ![](images/milestonesUI.png)
 
-
+Unsere Meilensteine für die Frontend-Entwicklung.
 
 ![](images/milestonesServer.png)
+
+Meilensteine der Backend-Entwicklung.
