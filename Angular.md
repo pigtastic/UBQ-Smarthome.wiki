@@ -1,3 +1,5 @@
+![](images/angular.png)
+
 Angular ist ein TypeScript-basiertes Framework zur Entwicklung von Front-End-Webapplikationen.
 
 Wir haben uns dazu entschieden mit Angular zu arbeiten, da einige Gruppenmitglieder bereits Erfahrungen mit Angular sammeln konnten und die Idee des MVVM (Model View ViewModel) Entwurfsmusters von Angular sehr gut fanden. Uns gefiel besonders, dass sich Controller und View durchgehend parallel synchronisierten.
