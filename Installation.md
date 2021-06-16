@@ -1,8 +1,8 @@
 ### Vorraussetzungen
-Es wird eine aktuelle Docker Installation sowie ```docker-compose``` > 1.28.0.
+Es wird eine aktuelle Docker Installation sowie ```docker-compose``` > 1.28.0 benötigt.
 
 ### Ablauf
-Um das gesamte Projekt zu starten muss in das [Starter-Verzeichniss](https://github.com/pigtastic/UBQ-Smarthome/tree/main/starter) gewechselt und das passende Skript ausgeführt werden. Aktuell unterstützen die Skripte die Installation auf Linux sowie im speziellen für den Raspberry Pi.
+Um das gesamte Projekt zu starten, muss in das [Starter-Verzeichniss](https://github.com/pigtastic/UBQ-Smarthome/tree/main/starter) gewechselt und das passende Skript ausgeführt werden. Aktuell unterstützen die Skripte die Installation auf Linux sowie im speziellen für den Raspberry Pi.
 <br><br> Das Skript Pi sieht wie folgt aus:
 ```bash
 #!/bin/sh
@@ -26,7 +26,7 @@ echo '\n FINISH'
 
 Die Gaia-Images werden von Dockerhub geladen, zudem wird ein Image von MongoDB passend für den Raspberry Pi gepullt. <br> Als nächstes wird mit ```docker-compose -p gaia-home --profile pi up --detach``` der Verbund aus Container gebaut und im Hintergrund gestartet.
 Über die Option ```--profile``` werden die korrekten Services für den Raspberry Pi genutzt. Als Optionen stehen "pi" oder "linux" zur Wahl.
-Da wir ein das docker-compose.yaml mit einem Profil nutzen, können wir mit einer Datei alle Betriebssystem abdecken. Sofern in Zukunft weitere Betriebssysteme unterstützt werden, kann die Datei entsprechend erweiterr werden.
+Da wir das docker-compose.yaml mit einem Profil nutzen, können wir mit einer Datei alle Betriebssystem abdecken. Sofern in Zukunft weitere Betriebssysteme unterstützt werden, kann die Datei entsprechend erweitert werden.
 
 
 Die docker-compose.yaml Datei sieht wie folgt aus:
