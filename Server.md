@@ -42,7 +42,7 @@ Im Folgende schauen wir uns eine Konfiguration genauer an. Diese ist auf die not
 Aus diesen Werten erzeugen wir ein ```Device```Objekt in unserer Datenbank.
 
 #### Generalisierung
-Das beschriebene Vorgehen ist abhängig vom Tasmota Discovery Publish. Um zukünftig auch Firmware von anderen Herstellern unterstützen zu können, ist die Verarbeitung mit dem Chain-of-Responsibility-Pattern gelöst. Das bedeutet, es gibt für jede Firmware einen Handler der von der Abstrakten Klasse ``ÀbstractHandler```erbt. Der Device-Provider hält eine Liste mit allen verfügbaren Firmware.
+Das beschriebene Vorgehen ist abhängig vom Tasmota Discovery Publish. Um zukünftig auch Firmware von anderen Herstellern unterstützen zu können, ist die Verarbeitung mit dem Chain-of-Responsibility-Pattern gelöst. Das bedeutet, es gibt für jede Firmware einen Handler der von der Abstrakten Klasse ``ÀbstractHandler```erbt. Der Device-Provider hält eine Liste mit allen verfügbaren Firmware Handlern.
 
 ```TypeScript
 abstract class AbstractHandler {
