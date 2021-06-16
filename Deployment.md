@@ -89,3 +89,6 @@ jobs:
           --tag pigtastic/gaia-server:latest \
           --platform linux/amd64,linux/arm/v7,linux/arm64 .
 ```
+
+### Dockerhub
+Die fertigen Images können von [Dockerhub](https://hub.docker.com/orgs/pigtastic/repositories) bezogen werden.
