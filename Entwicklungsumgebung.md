@@ -4,7 +4,7 @@ VSCode ist ein Quelltext-Editor der von Microsoft als OpenSource entwickelt wird
 
 Visual Studio Code (VSCode) ist auf allen gängigen Betriebsystemen wie Windows, MacOs und Linux plattformübergreifend verfügbar. Ermöglicht wird das über das Framework Electron. Dieses Framework macht es möglich Webapplikationen als Desktop Apps zu deployen. VSCode ist nämlich in Javascript und Typescript geschrieben und könnte daher in jedem modernen Webbrowser ausgeführt werden.
 
-Es werden nahezu alle gängigen Programmiersprachen unterstützt. Für Syntaxhighlighting, Debugging oder Autovervollständigung stehen zahlreiche Plugins zur Verfügung. Für dieses Projekt waren besonders Plugins wie Angular Snippets, ESLint und GraphQL hilfreich. Für eine schönere Optik der Dateien ist vscode-icons hilfreich. Dieses Plugin ersetzt die Standard Datei Symbole durch zum Dateityp passende.
+Es werden nahezu alle gängigen Programmiersprachen unterstützt. Für Syntaxhighlighting, Debugging oder Autovervollständigung stehen zahlreiche Plugins zur Verfügung. Für dieses Projekt waren besonders Plugins wie Angular Snippets, ESLint und GraphQL hilfreich. Für eine schönere Optik der Dateien wurde vscode-icons genutzt. Dieses Plugin ersetzt die Standard Datei Symbole durch zum Dateityp passende.
 
 Um besonders sauberen Code zu schreiben wurde auch CodeMetrics benutzt. Dieses Plugin überprüft die zyklomatische Komplexität von Methoden. Um falsch geschriebene Wörter zu identifizieren wurde CodeSpellChecker benutzt. 
 
