@@ -2,7 +2,7 @@
 
 Angular ist ein TypeScript-basiertes Framework zur Entwicklung von Front-End-Webapplikationen.
 
-Wir haben uns dazu entschieden mit Angular zu arbeiten, da einige Gruppenmitglieder bereits Erfahrungen mit Angular sammeln konnten und die Idee des MVVM (Model View ViewModel) Entwurfsmusters von Angular sehr gut fanden. Uns gefiel besonders, dass sich Controller und View durchgehend parallel synchronisierten.
+Wir haben uns dazu entschieden mit Angular zu arbeiten, da einige Gruppenmitglieder bereits Erfahrungen mit Angular sammeln konnten und die Idee des MVVM (Model View ViewModel) Entwurfsmusters von Angular sehr gut fanden. Uns gefiel besonders, dass sich Controller und View durchgehend parallel synchronisieren.
 
 Angular bietet umfangreiche Möglichkeiten, um geschriebenen Code einheitlich zu gestalten. Das hat uns in diesem Projekt sehr dabei geholfen, unseren Code homogen zu halten. Dadurch war es einfacher, sich in die geschriebenen Zeilen einzufinden und daran arbeiten zu können. Diese Gefühl der Konsistenz sorgte dafür, dass das Coding-Erlebnis für uns als sehr angenehm wahrgenommen wurde. Auch um den Aufbau der Komponenten und Services mussten wir uns nicht so viele Gedanken machen. Der Grund dafür war, dass es sehr identische "Baupläne" gab und wir uns recht schnell eingefunden hatten. 
 
