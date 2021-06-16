@@ -1,4 +1,4 @@
-![](images/angular.png)
+![](images/angular_logo.png)
 
 Angular ist ein TypeScript-basiertes Framework zur Entwicklung von Front-End-Webapplikationen.
 
