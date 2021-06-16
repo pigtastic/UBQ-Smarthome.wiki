@@ -80,11 +80,10 @@ networks:
 
 Das Compose File definiert wie die einzelnen Images miteinander "verschnürt" werden. Um gegenseitig auf die offenen Ports zugreifen zu können werden alle Services einem gemeinsamen Netzwerk zugewiesen. Die Tags ```ports``` verknüpfen die Ports der Container mit den Ports des lokalen Geräts, damit die Client Website aufgerufen werden kann. Der Server sowie die Datenbank müssen ihre Ports nicht veröffentlichen. Um besser am Produkt entwickeln zu können ist dies aber dennoch der Fall.<br> Die folgende Abbildung zeigt die Terminal-Ausgaben während der Installation.
 
-[[images/terminal_script.jpg]]
-
+![](images/terminal_script.jpg)
 
 Anschließend läuft das gesamte Produkt im Hintergrund und kann z.B. über die Docker Desktop App überwacht und gesteuert werden.
 Hier ist es auch möglich über das Terminal auf dem jeweiligen Container Befehle auszuführen oder einfach nur Log-Meldungen einzusehen.
 Die folgende Abbildung zeigt das fertige Produkt.
 
-[[images/docker_desktop.jpg]]
+![](images/docker_desktop.jpg])
