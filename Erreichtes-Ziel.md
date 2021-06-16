@@ -23,7 +23,7 @@ Um die Daten der Geräte (ID, angegebener Name, Status,...) zu speichern, haben 
 
 ## Dashboard
 
-[[images/dashboard.png]]
+![](images/dashboard.png)
 
 Unser Dashboard ist eine wichtige Seite unserer Plattform, da dort ausgewählte Widgets, und somit wichtige Informationen und Steuerungsfunktionen, ihren Platz finden. Wir haben in unserer Demo bereits einige Widgets auf unserem Dashboard platziert, um die Funktionalitäten besser illustrieren zu können. 
 
@@ -49,19 +49,19 @@ Mithilfe unseres Lichtwidgets kann man das angebundene Licht ein- und ausschalte
 
 ## Kategorien
 
-[[images/categories.png]]
+![](images/categories.png)
 
 Auf unserer Kategorien-Seite kann man die automatisch erkannten und eingepflegten Geräte nach Kategorien sortiert anzeigen lassen. So werden die Geräte in Lichter und Sensoren unterteilt und geordnet.
 
 ## Gruppen
 
-[[images/groups.png]]
+![](images/groups.png)
 
 Auf unserer Gruppen-Seite kann man sich selbst Gruppierungen der Geräte anlegen. Um in den Editiermodus zu wechseln, muss man in der linken Menüspalte auf das Stiftsymbol klicken. Nun kann man bereits angelegte Gruppen bearbeiten oder löschen und sich aber auch eigene Gruppen neu anlegen. Mithilfe von Gruppen fällt es den Usern leichter, ihre Geräte wiederzufinden. Man kann beispielsweise seine Ausstattung nach Zimmern (Wohnzimmer, Schlafzimmer, Küche,...) oder aber auch nach Aktivitäten (Filmeabend, Hausparty, Entspannung,...) sortieren und eine Gruppe erstellen. Somit fällt die lästige Suche nach bestimmten Geräten weg, und man hat alles in der gewünschten Ordnung.
 
 ## Einstellungen
 
-[[images/settings.png]]
+![](images/settings.png)
 
 Bei unserer Einstellungs-Seite kann man verschiedene Einstellungen an der Applikation vornehmen.
 
