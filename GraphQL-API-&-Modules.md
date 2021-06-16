@@ -8,4 +8,6 @@ Da es mit GraphQL möglich ist, die gewünschten Rückgabewerte einer Datenabfra
 
 Somit ist GraphQL eher für Clients optimiert und hat daher besser in unsere Projektabsichten hereingepasst.
 
+**SCHEMA Resolver Queries Mutations erklären**
+
 
