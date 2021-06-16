@@ -86,4 +86,4 @@ Anschließend läuft das gesamte Produkt im Hintergrund und kann z.B. über die 
 Hier ist es auch möglich über das Terminal auf dem jeweiligen Container Befehle auszuführen oder einfach nur Log-Meldungen einzusehen.
 Die folgende Abbildung zeigt das fertige Produkt.
 
-![](images/docker_desktop.jpg])
+![](images/docker_desktop.jpg)
