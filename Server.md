@@ -5,6 +5,10 @@ In einem Modul wird das Schema, die Revolver sowie ein Provider für die Datenba
 Der Provider wird an den benötigten Stelle via ```Dependancy Injection``` injiziert.
 **DI erklären**
 
+### UML
+Das Diagramm zeigt schematisch den Aufbau. 
+![](images/server-uml.png)
+
 ### Embedded MQTT Server
 Um mit MQTT Servern kommunizieren zu können, wird parallel zum Apollo Server noch ein [Aedes](https://github.com/moscajs/aedes) Server benötigt. Dieser leitet sämtliche Traffic über eine GraphQL Mutation weiter. Somit ist die Business Logik gänzlich getrennt vom MQTT Server. Durch diese Aufteilung ist es auch möglich, einen externen MQTT Server zu nutzen.  
 
@@ -64,5 +68,3 @@ if (handler.canHandle(topic)) {
 ```
 Aktuell können wir sowohl Tasmota Geräte sowie unsere eigene Gaia Firmware verwalten.
 
-
-![](images/server-uml.png)
