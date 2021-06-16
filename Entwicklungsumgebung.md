@@ -7,7 +7,9 @@ Visual Studio Code (VSCode) ist auf allen gängigen Betriebsystemen wie Windows,
 
 Es werden nahezu allen gängigen Programmiersprachen unterstützt. Für Syntaxhighlighting, Debugging oder Autovervollständigung stehen zahlreiche Plugins zur verfügung. Für dieses Projekt waren besonders Plugins wie Angular Snippets, ESLint und GraphQL hilfreich. Für eine schönere Optik der Dateien ist vscode-icons hilfreich. Dieses Plugin ersetzt die Standard Datei Symbole durch zum Dateityp passende.
 
-Um besonders sauberen Code zu schreiben wurde auch CodeMetrics benutzt. Dieses Plugin überprüft die zyklomatische Komplexität von Methoden. Um falsch geschriebene Wörter zu identifizieren wurde CodeSpellChecker benutzt. Um den Code Style gleich zu halten wurde für das gesamte Projekt ESLint eingeführt. Das sorgt für Code Style Guidelines dafür, das der Code über das gesamte Projekt Konsistent bleibt. Dadurch werden auch viele Merge Konflikte vermieden. ESLint steht für die IDE auch als Plugin zur Verfügung, so das Missachtungen der Guidelines direkt gehilighted werden können.
+Um besonders sauberen Code zu schreiben wurde auch CodeMetrics benutzt. Dieses Plugin überprüft die zyklomatische Komplexität von Methoden. Um falsch geschriebene Wörter zu identifizieren wurde CodeSpellChecker benutzt. 
+
+Um den Code Style gleich zu halten wurde für das gesamte Projekt ESLint eingeführt. Das sorgt für Code Style Guidelines dafür, das der Code über das gesamte Projekt Konsistent bleibt. Dadurch werden auch viele Merge Konflikte vermieden. ESLint steht für die IDE auch als Plugin zur Verfügung, so das Missachtungen der Guidelines direkt gehilighted werden können.
 
 
 
