@@ -9,6 +9,8 @@ Der Provider wird an den benötigten Stelle via ```Dependancy Injection``` injiz
 Um mit MQTT Servern kommunizieren zu können, wird parallel zum Apollo Server noch ein [Aedes](https://github.com/moscajs/aedes) Server benötigt. Dieser leitet sämtliche Traffic über eine GraphQL Mutation weiter. Somit ist die Business Logik gänzlich getrennt vom MQTT Server. Durch diese Aufteilung ist es auch möglich, einen externen MQTT Server zu nutzen.  
 
 ### Automatisiertes Anlegen von Geräten
+Ein definiertes Ziel ist es, das Anlegen von Geräten so einfach wie möglich zu gestalten. Daher wurde eine Möglichkeit geschaffen die minimalsten Einsatz vom Anwender erfordert. Bei der Einrichtung der Tasmota-IoT-Geräte muss zusätzlich die IP-Adresse des MQTT Servers sowie der Port (Standard 1883) angegeben werden. Damit ist die Konfiguration angeschlossen und schon ist das Gerät **Gaia-Ready**.
+
 #### Tasmota
 Tasmota veröffentlich bei der Anmeldung am Server einmalig eine Konfiguration. 
 Diese enthält alle notwendigen Informationen, um das Gerät in Gaia anlegen zu können.
@@ -37,7 +39,18 @@ Im Folgende schauen wir uns eine Konfiguration genauer an. Diese ist auf die not
 Aus diesen Werten erzeugen wir ein ```Device```Objekt in unserer Datenbank.
 
 #### Generalisierung
-Das beschriebene Vorgehen ist abhängig vom Tasmota Discovery Publish. Um zukünftig auch Firmware von anderen Herstellern unterstützen zu können wurde die Verarbeitung von 
+Das beschriebene Vorgehen ist abhängig vom Tasmota Discovery Publish. Um zukünftig auch Firmware von anderen Herstellern unterstützen zu können, ist die Verarbeitung mit dem Chain-of-Responsibility-Pattern gelöst. Das bedeutet, es gibt für jede Firmware einen Handler der von der Abstrakten Klasse ``ÀbstractHandler```erbt. Der Device-Provider hält eine Liste mit allen verfügbaren Firmware.
+
+```TypeScript
+abstract class AbstractHandler {
+  abstract canHandle(data: String): boolean; #1
+
+  abstract handleChangeState(device: Device, fn: string, state: string, dataBaseConnection: any); #2
+
+  abstract handleMqttPublish(topic: any, payload: any, dataBaseConnection: any); #3
+}
+```
+#1: Diese Methode wird genutzt um herauszufinden, ob der Handler mit dem aktuellen Payload umgehen kann. 
 
 
 
