@@ -4,7 +4,7 @@ GraphQL ist eine relativ neue Abfragesprache aus dem Hause Facebook. Mit ihr kö
 
 GraphQL ist besonders schlank und einfach ins Frontend einzubinden, weswegen wir uns dazu entschieden haben, damit zu arbeiten.
 
-Es können mit diese Query Sprache im vergleich zu REST präzisere anfragen an eine API gestellt werden. Der Payload der Anfrage enthält dabei explizit nur die geforderten Daten. Das ist Ressourcen schonender gerade auch im Hinblick auf mobile Datennutzung. In diesem Bereich ist es besonders wichtig die Übertragungsgröße der Daten möglichst gering zu halten.
+Es können mit dieser Query Sprache im vergleich zu REST präzisere anfragen an eine API gestellt werden. Der Payload der Anfrage enthält dabei explizit nur die geforderten Daten. Das ist Ressourcen schonender gerade auch im Hinblick auf mobile Datennutzung. In diesem Bereich ist es besonders wichtig die Übertragungsgröße der Daten möglichst gering zu halten.
 
 Ein weiterer Vorteil der expliziten Datenanfrage ist die reduzierte Anzahl an Datenbank abfragen. Bei REST kann es sein, dass bei einer Anfrage mehrere Queries an eine Datenbank getätigt werden, obwohl nur ein Teil der Daten überhaupt benötigt wird. Durch die Reduktion dieser Anfragen wird die Auslastung der Datenbank verringert und eine bessere und schnellere Performance erzielt.
 
