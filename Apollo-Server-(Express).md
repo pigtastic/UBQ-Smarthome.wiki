@@ -1,4 +1,4 @@
-**TODO MaMa**
+![](images/apollo_server.png)
 
 Apollo Server ist ein Open-Source GraphQL Server, der mit vielen Node.js HTTP Server-Frameworks kompatibel ist.
 
