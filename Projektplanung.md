@@ -39,11 +39,11 @@ Wir haben uns dazu entschieden, während des Projekts mit Scrum zu arbeiten. Fü
 
 Wir haben sie wie folgt festgelegt:
 
-Unsere Meilensteine für die **Frontend-Entwicklung**.
+Unsere Meilensteine für die **Frontend-Entwicklung**:
 
 ![](images/milestonesUI.png)
 
-Meilensteine der **Backend-Entwicklung**.
+Meilensteine der **Backend-Entwicklung**:
 
 ![](images/milestonesServer.png)
 
