@@ -23,7 +23,8 @@ Im Folgende schauen wir uns eine Konfiguration genauer an. Diese ist auf die not
       0,
       0
    ]
-}```
+}
+```
 
 * "dn" steht für DeviceName und enthält den Namen, den das Gerät bei der Konfiguration erhalten hat.
 * "t" steht für Topic. Dieses Topic ist notwendig, um genau dieses Gerät anzusprechen.
