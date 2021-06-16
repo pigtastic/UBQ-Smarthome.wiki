@@ -13,5 +13,6 @@ Um den Code Style gleich zu halten wurde für das gesamte Projekt ESLint eingef�
 
 ### IntelliJ IDEA
 IntelliJ ist eine IDE des Unternehmens JetBrains und streng genommen für die Programmiersprachen Java, Kotlin, Groove und Scala gedacht. 
-Man kann durch Plugins den Funktionsumfang so erweitern, dass auch Programme in JavaScript bzw. TypeScript problemlos damit entwickelt werden können. 
+Es ist möglich durch Plugins den Funktionsumfang so erweitern, dass auch Programme in JavaScript bzw. TypeScript problemlos damit entwickelt werden können. 
+
 Auch in dieser IDE wurde via Plugin zyklomatische Komplextiät geprüft und ein automatisiertes ESLint durchgeführt.
