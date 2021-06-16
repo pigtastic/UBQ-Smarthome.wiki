@@ -7,8 +7,6 @@
     * [Raspberry Pi](./Raspberry-Pi)
     * [Shelly 1](./Shelly-1)
     * [Temperatursenor ESP8266 mit DS18b20](./Temperatursenor-ESP8266-mit-DS18b20)
-* [Deployment](./Deployment)
-* [Installation](./Installation)
 * Technologie Stack
     * [Angular](./Angular)
     * [Apollo Server (Express)](./Apollo-Server-(Express))
@@ -21,6 +19,8 @@
   * [Client](./Client)
   * [Server](./Server)
   * [Datenmodell](./Datenmodell)
+* [Deployment](./Deployment)
+* [Installation](./Installation)
 * Projektabschluss
     * [Erreichtes Ziel](./Erreichtes-Ziel)
     * [Zeitjournal](./Zeitjournal)
