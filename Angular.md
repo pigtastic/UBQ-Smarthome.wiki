@@ -6,27 +6,9 @@ Angular bietet umfangreiche Möglichkeiten, um geschriebenen Code einheitlich zu
 
 Ein weiterer Punkt, der für Angular sprach, war für uns der Aspekt der Wartbarkeit. Der Grund dafür war, dass wir uns auch in Zukunft noch mit dem Projekt auseinandersetzen wollten. Da Google innerhalb des Unternehmens selbst Angular bei der Entwicklung von Anwendungen benutzt, konnten wir davon ausgehen, dass Angular weiterhin regelmäßig gewartet und ausgebaut wird. Für die Überlegungen unserer zukünftigen Pläne spielte dieser Aspekt daher ebenfalls eine Rolle.
 
-
+Was uns persönlich ebenfalls an Angular gefiel war die Organisation des Codes. Durch das Prinzip, Code in einem oder mehreren Modulen zu ordnen, gewann unser Projekt unheimlich viel an Übersichtlichkeit und Komposition. So haben wir uns jederzeit schnell im Code, und dessen Struktur, zurechtgefunden.
+Auch die Möglichkeiten zur frühzeitigen Fehlererkennung sind uns bei Angular immens ins Auge gestochen. Dadurch, dass es mit TypeScript erstellt wurde, bringt es viele Vorteile mit sich. Eine Funktion, die von uns während der Entwicklung, und vor allem während der Fehlersuche, intensiv genutzt wurde, war die Möglichkeit, den Code direkt im Browser zu debuggen. Oft haben wir die Fehler in unserer Programmierung nicht sofort gefunden und mithilfe dieses nützlichen Features war es sehr einfach, das Problem ausfindig zu machen.
 
 Außerdem spielte bei der Entscheidung eine Rolle, dass sowohl im Frontend als auch im Backend in diesem Projekt basierend auf Node.js und TypeScript gearbeitet wurde und somit die Lernkurve deutlich steiler ausfiel.
 
 Zur Einarbeitung und Auffrischung der Kenntnisse empfanden wir den [Online Kurs auf Pluralsight](https://app.pluralsight.com/player?course=angular-fundamentals&author=jim-cooper&name=angular-fundamentals-m0&clip=0) als sehr gute Basis, um dem Projekt gerecht zu werden.
-
-
-
-***
-
-*Was Angular so besonders macht:*
-
-*Was Angular nicht so gut macht:* 
-
-*Funktionsweise von Angular:* 
-
-*Die verschiedenen Module:* 
-
-*Wie unheimlich vielfältig Angular ist:*
-
-*Welche Module wir benutzt haben:*
-
-*Die Vor- und Nachteile der Module:* 
-
