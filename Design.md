@@ -3,7 +3,7 @@
 Uns war von Anfang an klar, dass wir unser Design schlicht und übersichtlich halten wollen.
 Nachdem wir eine Weile über das Design diskutiert hatten, konnten wir unsere Vorstellungen in einem ersten Mockup festhalten:
 
-[[images/mockup-lightpage.png]]
+![](images/mockup-lightpage.png)
 
 Da wir unsere Plattform zunächst an der Steuerung von Lichtern getestet hatten, war unser Mockup sehr auf das Thema "Licht" ausgerichtet.
 
@@ -28,7 +28,7 @@ Bei unserer Designfindung wollten wir einen großen Button in der Mitte der Steu
 
 ## Settingspage
 
-[[images/mockup-settingspage.png]]
+![](images/mockup-settingspage.png)
 
 Bei der Settingspage war es uns wichtig, dass der Nutzer die wichtigsten Einstellungen auf einen Blick hat. Bei der Eingabe der Server-Adresse war es uns zudem wichtig, dass der User keine versehentlichen Änderungen vornehmen kann. Daher haben wir einen zusätzlichen Editier-Button eingebaut. Änderungen an dem Textfeld können also nur vorgenommen werden, wenn der Editier-Button geklickt wurde.
 
