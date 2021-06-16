@@ -23,7 +23,8 @@ Nachdem für uns klar war, wie wir uns austauschen möchten, machten wir uns an 
 
 Während des Projekts arbeiteten wir viel mit Shellys, um unsere Funktionalitäten zu testen. Das hatte den Hintergrund, dass einige von uns bereits solche Geräte im privaten Rahmen besaßen und auch schon viel damit herumexperimentiert hatten. Somit nahmen sie eine wichtige Rolle in unserem Projekt und dessen Testzwecken ein.
 
-
+Um die Daten unserer Plattform zu speichern, entschieden wir uns für eine MongoDB. Dahinter steckte die Überlegung, dass unsere Architekturen bereits sehr JSON-orientiert aufgebaut waren und MongoDB uns daher eine effiziente Integration bot. **???**
+Um die bereits bestehenden Daten und Daten, welche während der Laufzeit anfallen, zu synchronisieren, empfanden wir GraphQL als optimale Lösung.
 
 **TODO Leia** blablabl online machen wir dies und das mit dem dingens und dann schicken wir Daten oder so und ja. 
 
