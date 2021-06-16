@@ -8,7 +8,7 @@ Grundsätzlich sind zwei Arten von Geräten für Tasmota geeignet. Das sind auf 
 Mit Tasmota als installierter Firmware können Geräte den Status von Knöpfen und Schaltern, sowie viele Arten von Sensoren wie Temperatur, Feuchtigkeit, Helligkeit usw. lesen. Es können Geräte wie Relais, LEDs, IR transmitter und viele mehr geschalten werden.
 
 Tasmota nutzt unter anderem MQTT als Übertragungsprotokoll und bietet mit einer simplen Weboberfläche Möglichkeiten zur Konfiguration.
-Da Gaia auf lokale Lösungen baut ist Tasmota als Firmware für Geräte besonders gut geeignet. Um die Firmware zu nutzen, ist keine Cloudanbindung notwendig. Alles kann lokal über Wifi im 2,4 GHz oder 5 GHz Netz betrieben werden. Als weitere Protokolle unter
+Da Gaia auf lokale Lösungen baut ist Tasmota als Firmware für Geräte besonders gut geeignet. Um die Firmware zu nutzen, ist keine Cloudanbindung notwendig. Alles kann lokal über Wifi im 2,4 GHz oder 5 GHz Netz betrieben werden.
 
 Tasmota ist somit die beste Möglichkeit um ESP8266 basierte Boards in ein vielseitiges IoT Gerät zu verwandeln.
 
