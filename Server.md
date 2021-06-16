@@ -51,6 +51,12 @@ abstract class AbstractHandler {
 }
 ```
 #1: Diese Methode wird genutzt um herauszufinden, ob der Handler mit dem aktuellen Payload umgehen kann. 
+#2: Verarbeitung von Payload gesendet vom Client
+#3: Verarbeitung von MQTT Payload
+
+
+
+
 
 
 
