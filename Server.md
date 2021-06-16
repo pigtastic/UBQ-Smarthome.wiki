@@ -37,7 +37,7 @@ Im Folgende schauen wir uns eine Konfiguration genauer an. Diese ist auf die not
 
 * "dn" steht für DeviceName und enthält den Namen, den das Gerät bei der Konfiguration erhalten hat.
 * "t" steht für Topic. Dieses Topic ist notwendig, um genau dieses Gerät anzusprechen.
-* "rl" steh für Relais. Tasmota unterstützt Geräte mit bis zu 8 integrierten Relais, die sich unabhängig voneinander schalten lassen. Die Beispielhafte Konfiguration gibt an, dass nur Relais 1 aktiv ist.
+* "rl" steht für Relais. Tasmota unterstützt Geräte mit bis zu 8 integrierten Relais, die sich unabhängig voneinander schalten lassen. Die Beispielhafte Konfiguration gibt an, dass nur Relais 1 aktiv ist.
 
 Aus diesen Werten erzeugen wir ein ```Device```Objekt in unserer Datenbank.
 
