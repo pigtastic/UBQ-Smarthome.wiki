@@ -1,4 +1,4 @@
-![](images/apollo_server.png)
+![](images/apollo.png)
 
 Apollo Server ist ein Open-Source GraphQL Server, der mit vielen Node.js HTTP Server-Frameworks kompatibel ist.
 
@@ -11,3 +11,5 @@ Apollo bietet zahlreiche Erweiterungen und Frameworks. Für dieses Projekt ist d
 Anfragen können aber auch per HTTP GET oder POST Requests an den Server gesendet werden. Dafür muss die entsprechende Query oder Mutation als Payload im Body übergeben werden.
 
 Der Apollo Server kann auch als Middleware genutzt werden. So können Anfragen verarbeitet und zu einer REST API oder an einen Microservice gesendet werden. Für uns dient er als Middleware zur Mongo Datenbank. Der Server ist dafür zuständig Geräte etc. in der Datenbank anzulegen, zu bearbeiten und zu lesen.
+
+![](images/apollo_graph.png)
