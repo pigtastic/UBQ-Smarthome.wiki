@@ -1,8 +1,12 @@
-**TODO Leia mehr über angular (vor-nachteile etc.)**
-
 Angular ist ein TypeScript-basiertes Framework zur Entwicklung von Front-End-Webapplikationen.
 
-Wir haben uns dazu entschieden mit Angular zu arbeiten, da einige Gruppenmitglieder bereits Erfahrungen mit Angular sammeln konnten und die Idee des MVVM (Model View ViewModel) Entwurfsmusters von Angular sehr gut fanden.
+Wir haben uns dazu entschieden mit Angular zu arbeiten, da einige Gruppenmitglieder bereits Erfahrungen mit Angular sammeln konnten und die Idee des MVVM (Model View ViewModel) Entwurfsmusters von Angular sehr gut fanden. Uns gefiel besonders, dass sich Controller und View durchgehend parallel synchronisierten.
+
+Angular bietet umfangreiche Möglichkeiten, um geschriebenen Code einheitlich zu gestalten. Das hat uns in diesem Projekt sehr dabei geholfen, unseren Code homogen zu halten. Dadurch war es einfacher, sich in die geschriebenen Zeilen einzufinden und daran arbeiten zu können. Diese Gefühl der Konsistenz sorgte dafür, dass das Coding-Erlebnis für uns als sehr angenehm wahrgenommen wurde. Auch um den Aufbau der Komponenten und Services mussten wir uns nicht so viele Gedanken machen. Der Grund dafür war, dass es sehr identische "Baupläne" gab und wir uns recht schnell eingefunden hatten. 
+
+Ein weiterer Punkt, der für Angular sprach, war für uns der Aspekt der Wartbarkeit. Der Grund dafür war, dass wir uns auch in Zukunft noch mit dem Projekt auseinandersetzen wollten. Da Google innerhalb des Unternehmens selbst Angular bei der Entwicklung von Anwendungen benutzt, konnten wir davon ausgehen, dass Angular weiterhin regelmäßig gewartet und ausgebaut wird. Für die Überlegungen unserer zukünftigen Pläne spielte dieser Aspekt daher ebenfalls eine Rolle.
+
+
 
 Außerdem spielte bei der Entscheidung eine Rolle, dass sowohl im Frontend als auch im Backend in diesem Projekt basierend auf Node.js und TypeScript gearbeitet wurde und somit die Lernkurve deutlich steiler ausfiel.
 
@@ -11,7 +15,6 @@ Zur Einarbeitung und Auffrischung der Kenntnisse empfanden wir den [Online Kurs 
 
 
 ***
-CONTROLLTER VIEW PARALLEL
 
 *Was Angular so besonders macht:*
 
