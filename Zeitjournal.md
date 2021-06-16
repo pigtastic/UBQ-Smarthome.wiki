@@ -4,7 +4,7 @@ Wir haben unsere Zeiten mit Clockify getrackt, da uns die vielfältigen Optionen
 ![](images/zeit.png)
 
 Leia Lederer:
-[Journal Leia](data/Clockify_Summary_Report_Leia.pdf)
+[Journal](data/Clockify_Summary_Report_Leia.pdf)
 
 Marcel Henning:
 [Journal](data/Clockify_Summary_Report_Marcel.pdf)
