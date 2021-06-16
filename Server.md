@@ -5,5 +5,33 @@ In einem Modul wird das Schema, die Revolver sowie ein Provider für die Datenba
 Der Provider wird an den benötigten Stelle via ```Dependancy Injection``` injiziert.
 **DI erklären**
 
+### Automatisiertes Anlegen von Geräten
+Tasmota veröffentlich bei der Anmeldung am Server einmalig eine Konfiguration. 
+Diese enthält alle notwendigen Informationen, um das Gerät in Gaia anlegen zu können.
+Im Folgende schauen wir uns eine Konfiguration genauer an. Diese ist auf die notwendigen Eigenschaften gekürzt, die wir verarbeiten.
+```json
+{
+   "dn":"Ecklicht",
+   "t":"tasmota_644419",
+   "rl":[
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+   ]
+}```
+
+"dn"
+
+
+### Handler Pattern
+Um die 
+
+
+
 
 ![](images/server-uml.png)
