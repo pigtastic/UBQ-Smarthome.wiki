@@ -50,9 +50,9 @@ abstract class AbstractHandler {
   abstract handleMqttPublish(topic: any, payload: any, dataBaseConnection: any); #3
 }
 ```
-#1: Diese Methode wird genutzt um herauszufinden, ob der Handler mit dem aktuellen Payload umgehen kann. 
-#2: Verarbeitung von Payload gesendet vom Client
-#3: Verarbeitung von MQTT Payload
+1. Diese Methode wird genutzt um herauszufinden, ob der Handler mit dem aktuellen Payload umgehen kann. 
+2. Verarbeitung von Payload gesendet vom Client
+3. Verarbeitung von MQTT Payload
 
 Ein Payload wird abgearbeitet, indem jeder verfügbare Handler "gefragt" wird, ob er diesen Payload verarbeiten kann.
 Wenn dies zutrifft, wird der Payload je nach Ursprung verarbeitet.
@@ -62,6 +62,7 @@ if (handler.canHandle(topic)) {
  handler.handleMqttPublish(topic, payload, mongoDevices);
 }
 ```
+Aktuell können wir sowohl Tasmota Geräte sowie unsere eigene Gaia Firmware verwalten.
 
 
 ![](images/server-uml.png)
