@@ -54,16 +54,14 @@ abstract class AbstractHandler {
 #2: Verarbeitung von Payload gesendet vom Client
 #3: Verarbeitung von MQTT Payload
 
-
-
-
-
-
-
-### Handler Pattern
-Um die 
-
-
+Ein Payload wird abgearbeitet, indem jeder verfügbare Handler "gefragt" wird, ob er diesen Payload verarbeiten kann.
+Wenn dies zutrifft, wird der Payload je nach Ursprung verarbeitet.
+Im Code sieht diese Prozedur wir folgt aus:
+```TypeScript
+if (handler.canHandle(topic)) {
+ handler.handleMqttPublish(topic, payload, mongoDevices);
+}
+```
 
 
 ![](images/server-uml.png)
