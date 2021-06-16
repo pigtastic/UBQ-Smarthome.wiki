@@ -11,7 +11,7 @@ Hier wird lediglich der Name mit einer Id ($oid: Object Identifier) eingespeiche
 }
 ```
 
-Unsere zweite Kollektion Beinhaltet die Geräte. Aktuell gibt es ausschließlich Datenmodele für MQTT. Es ist aber möglich auch zukünftig weitere Modelle für andere Protokolle in diese Kollektion zu einzubringen. Unter "fn" sind unsere möglichen Funktionen des jeweiligen Geräts gespeichert. Das Beispiel zeigt eine Konfiguration für ein Relais, also einen Schalter mit den zwei Zuständen AN oder AUS. Hier könnten auch weitere Relais sowie ihren Zustand angelegt und gespeichert werden. 
+Unsere zweite Kollektion Beinhaltet die Geräte. Aktuell gibt es ausschließlich Datenmodele für MQTT. Es ist aber möglich auch zukünftig weitere Modelle für andere Protokolle in diese Kollektion einzubringen. Unter "fn" sind unsere möglichen Funktionen des jeweiligen Geräts gespeichert. Das Beispiel zeigt eine Konfiguration für ein Relais, also einen Schalter mit den zwei Zuständen AN oder AUS. Hier könnten auch weitere Relais sowie ihren Zustand angelegt und gespeichert werden. 
 
 ```json
 {
