@@ -1,3 +1,6 @@
+### Vorraussetzungen
+Es wird eine aktuelle Docker Installation sowie ```docker-compose``` > 1.28.0.
+
 Um das gesamte Projekt zu starten muss in das [Starter-Verzeichniss](https://github.com/pigtastic/UBQ-Smarthome/tree/main/starter) gewechselt und das passende Skript ausgeführt werden. Aktuell unterstützen die Skripte die Installation auf Linux sowie im speziellen für den Raspberry Pi.
 <br><br> Das Skript Pi sieht wie folgt aus:
 ```bash
